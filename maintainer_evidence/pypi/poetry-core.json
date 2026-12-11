@@ -1,0 +1,24 @@
+{
+  "name": "poetry-core",
+  "version": "2.5.0",
+  "summary": "Poetry PEP 517 Build Backend",
+  "project_urls": {
+    "Bug Tracker": "https://github.com/python-poetry/poetry/issues",
+    "Homepage": "https://github.com/python-poetry/poetry-core",
+    "Repository": "https://github.com/python-poetry/poetry-core"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "# Poetry Core",
+    "[![Poetry](https://img.shields.io/endpoint?url=https://python-poetry.org/badge/v0.json)](https://python-poetry.org/)"
+  ],
+  "declared_maintainer_name": "Arun Babu Neelicattu",
+  "source": {
+    "url": "https://pypi.org/pypi/poetry-core/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.399186+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/poetry-core/json",
+    "raw_sha256": "fe8de672becd4c00b8562dca56cafa72e1f207a86f195538e50d5cc2d0459e3b",
+    "raw_bytes": 111550
+  }
+}

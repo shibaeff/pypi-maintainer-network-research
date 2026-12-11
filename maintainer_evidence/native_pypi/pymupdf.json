@@ -1,0 +1,16 @@
+{
+  "package": "pymupdf",
+  "status": 200,
+  "title": "pymupdf \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/pymupdf/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/Artifex/",
+      "label": "Artifex"
+    }
+  ],
+  "source_sha256": "2b85fd12f0333098c39d8380df56f90704e22700994952086f78b40068246baf",
+  "retrieved_at": "2026-12-09T11:06:49.058Z"
+}

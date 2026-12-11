@@ -1,0 +1,11 @@
+{
+  "package": "cachecontrol",
+  "retrieved_at": "2026-12-09T11:05:26.440115+00:00",
+  "declared_rosters": [],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "psf/cachecontrol",
+    "httplib2/httplib2"
+  ]
+}

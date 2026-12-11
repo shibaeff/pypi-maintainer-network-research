@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-nvshmem-cu13",
+  "status": 200,
+  "title": "nvidia-nvshmem-cu13 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-nvshmem-cu13/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "21bc662543d3003408c1748cf01d8250803734cf6f4a2bc317367bcb58e0ddf5",
+  "retrieved_at": "2026-12-09T11:06:51.873Z"
+}

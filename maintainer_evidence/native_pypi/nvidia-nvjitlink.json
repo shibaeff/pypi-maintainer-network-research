@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-nvjitlink",
+  "status": 200,
+  "title": "nvidia-nvjitlink \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-nvjitlink/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "d6500b32382752a20f496bbfa334f1ba2b580a2ab4372ed81fb1a2e65920770f",
+  "retrieved_at": "2026-12-09T11:06:51.743Z"
+}

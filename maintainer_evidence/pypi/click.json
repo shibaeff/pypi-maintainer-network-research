@@ -1,0 +1,27 @@
+{
+  "name": "click",
+  "version": "8.5.1",
+  "summary": "Composable command line interface toolkit",
+  "project_urls": {
+    "Changes": "https://click.palletsprojects.com/page/changes/",
+    "Chat": "https://discord.gg/pallets",
+    "Documentation": "https://click.palletsprojects.com/",
+    "Donate": "https://palletsprojects.com/donate",
+    "Source": "https://github.com/pallets/click/"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "-   Supports lazy loading of subcommands at runtime",
+    "The Pallets organization develops and supports Click and other popular",
+    "allow the maintainers to devote more time to the projects, [please"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/click/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.648087+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/click/json",
+    "raw_sha256": "e509b359020b9623596f4e086c6092c94e6986dad55fd02b067e0e221e151110",
+    "raw_bytes": 104041
+  }
+}

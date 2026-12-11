@@ -1,0 +1,25 @@
+{
+  "name": "logfire-sdk",
+  "version": "6.2.0",
+  "summary": "The best Python observability tool! 🪵🔥",
+  "project_urls": {
+    "Changelog": "https://github.com/pydantic/logfire/blob/main/CHANGELOG.md",
+    "Documentation": "https://pydantic.dev/docs/logfire/",
+    "Homepage": "https://pydantic.dev/logfire",
+    "Source": "https://github.com/pydantic/logfire"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "[Pydantic Logfire](https://pydantic.dev/logfire).",
+    "`import logfire`. See the [SDK getting-started guide](https://pydantic.dev/docs/logfire/get-started/first-trace)"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/logfire-sdk/json",
+    "retrieval_timestamp": "2026-12-09T11:04:32.354666+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/logfire-sdk/json",
+    "raw_sha256": "8d1d9b23c8ff9503524b9fbe2dbbd8dba86d4f87ac5745f520c2703dfb4f9e68",
+    "raw_bytes": 34433
+  }
+}

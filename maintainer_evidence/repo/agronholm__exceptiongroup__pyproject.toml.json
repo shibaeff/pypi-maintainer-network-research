@@ -1,0 +1,14 @@
+{
+  "repository": "agronholm/exceptiongroup",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/agronholm/exceptiongroup/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:32.698236+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/agronholm/exceptiongroup/HEAD/pyproject.toml",
+    "raw_sha256": "ebbcb2cfeb018d5053d2f53fc365e65d7bd28595e840c7685e82e84d504c2186",
+    "raw_bytes": 2980
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

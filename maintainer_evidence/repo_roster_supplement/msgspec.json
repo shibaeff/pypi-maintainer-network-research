@@ -1,0 +1,27 @@
+{
+  "package": "msgspec",
+  "retrieved_at": "2026-12-09T11:05:27.582162+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 5,
+      "distinct_named_entries": 5,
+      "names": [
+        "The msgspec community",
+        "Ofek Lev",
+        "Nikita Sobolev",
+        "Janek Nouvertn\u00e9",
+        "Tseluiko Aleksandr"
+      ],
+      "source_sha256": "e506a37d9cbc7783566a4ebf6450b29738955c4dac45e5ab68319c0af6034779",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "msgspec/msgspec",
+    "ijl/orjson"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "jupyterlab-server",
+  "status": 200,
+  "title": "jupyterlab-server \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/jupyterlab-server/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/jupyter/",
+      "label": "Project Jupyter"
+    }
+  ],
+  "source_sha256": "4d31db580fe7bc86c0792c8b0ae93de4cf836e8089ed3c6ef5cae2288c0f3e72",
+  "retrieved_at": "2026-12-09T11:06:50.860Z"
+}

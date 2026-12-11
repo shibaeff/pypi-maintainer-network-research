@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cufile",
+  "version": "1.20.1.14",
+  "summary": "cuFile GPUDirect libraries",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "cuFile GPUDirect libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cufile/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.399977+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufile/json",
+    "raw_sha256": "68d02526045196e883aab460cab2306c5c79dd2a2fc69f06283f2dc1a361a1f8",
+    "raw_bytes": 28261
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

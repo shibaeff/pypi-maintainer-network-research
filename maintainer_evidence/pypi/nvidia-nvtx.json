@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-nvtx",
+  "version": "13.5.76",
+  "summary": "NVIDIA Tools Extension",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-nvtx/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.642905+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvtx/json",
+    "raw_sha256": "065df2d1afd58299e12b293275737cc09be7b0816d61babe182ec77671fa1ec3",
+    "raw_bytes": 46220
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

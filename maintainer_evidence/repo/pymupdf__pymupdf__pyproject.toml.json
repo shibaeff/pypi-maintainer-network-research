@@ -1,0 +1,14 @@
+{
+  "repository": "pymupdf/pymupdf",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pymupdf/pymupdf/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:41.225122+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pymupdf/pymupdf/HEAD/pyproject.toml",
+    "raw_sha256": "d1051651dc236a0ed7cdc92c64391fd30a90157267ebdb6787e389dfd52863ed",
+    "raw_bytes": 93
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

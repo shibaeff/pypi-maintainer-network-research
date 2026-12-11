@@ -1,0 +1,27 @@
+{
+  "name": "msgspec",
+  "version": "0.23.0",
+  "summary": "A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML.",
+  "project_urls": {
+    "Homepage": "https://msgspec.dev",
+    "Issue Tracker": "https://github.com/msgspec/msgspec/issues",
+    "Source": "https://github.com/msgspec/msgspec"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "support for [JSON](https://json.org), [MessagePack](https://msgpack.org),",
+    "- 🎉 **Support for a wide variety of Python types**. Additional types may be",
+    "supported through",
+    "**Encode** messages as JSON, or one of the many other supported protocols.",
+    "[pydantic](https://pydantic.dev/docs/validation/latest/get-started/). For supported types,"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/msgspec/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.304823+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/msgspec/json",
+    "raw_sha256": "bb6cd51c84f31298183fcc80f0cd9040897bd3db0f09fdcf641cf93c7fa63bf1",
+    "raw_bytes": 1092840
+  }
+}

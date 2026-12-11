@@ -1,0 +1,873 @@
+{
+  "click": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/click/",
+    "retrieved_at": "2026-12-09T11:06:47.498Z"
+  },
+  "typing-inspection": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pydantic/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/typing-inspection/",
+    "retrieved_at": "2026-12-09T11:06:47.519Z"
+  },
+  "attrs": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/attrs/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/attrs/",
+    "retrieved_at": "2026-12-09T11:06:47.552Z"
+  },
+  "markupsafe": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/MarkupSafe/",
+    "retrieved_at": "2026-12-09T11:06:47.829Z"
+  },
+  "jinja2": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/Jinja2/",
+    "retrieved_at": "2026-12-09T11:06:47.872Z"
+  },
+  "jsonschema": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/jsonschema/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/jsonschema/",
+    "retrieved_at": "2026-12-09T11:07:33.155Z"
+  },
+  "referencing": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/jsonschema/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/referencing/",
+    "retrieved_at": "2026-12-09T11:06:48.141Z"
+  },
+  "jsonschema-specifications": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/jsonschema/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/jsonschema-specifications/",
+    "retrieved_at": "2026-12-09T11:06:48.264Z"
+  },
+  "sniffio": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/trio/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/sniffio/",
+    "retrieved_at": "2026-12-09T11:06:48.382Z"
+  },
+  "werkzeug": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/Werkzeug/",
+    "retrieved_at": "2026-12-09T11:06:48.536Z"
+  },
+  "opentelemetry-exporter-otlp-proto-common": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/opentelemetry/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/",
+    "retrieved_at": "2026-12-09T11:06:48.673Z"
+  },
+  "exceptiongroup": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/trio/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/exceptiongroup/",
+    "retrieved_at": "2026-12-09T11:06:48.699Z"
+  },
+  "itsdangerous": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/itsdangerous/",
+    "retrieved_at": "2026-12-09T11:06:48.822Z"
+  },
+  "flask": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/Flask/",
+    "retrieved_at": "2026-12-09T11:06:48.881Z"
+  },
+  "python-discovery": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/tox/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/python-discovery/",
+    "retrieved_at": "2026-12-09T11:06:48.909Z"
+  },
+  "blinker": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets-eco/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/blinker/",
+    "retrieved_at": "2026-12-09T11:06:49.026Z"
+  },
+  "pymupdf": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/Artifex/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/pymupdf/",
+    "retrieved_at": "2026-12-09T11:06:49.058Z"
+  },
+  "litellm": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/LiteLLM/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/litellm/",
+    "retrieved_at": "2026-12-09T11:06:49.114Z"
+  },
+  "cachecontrol": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/psf/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/CacheControl/",
+    "retrieved_at": "2026-12-09T11:07:30.406Z"
+  },
+  "croniter": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pallets-eco/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/croniter/",
+    "retrieved_at": "2026-12-09T11:06:49.476Z"
+  },
+  "poetry-core": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/poetry/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/poetry-core/",
+    "retrieved_at": "2026-12-09T11:06:49.608Z"
+  },
+  "jupyterlab-pygments": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/jupyter/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/jupyterlab-pygments/",
+    "retrieved_at": "2026-12-09T11:06:49.733Z"
+  },
+  "django": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/django/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/Django/",
+    "retrieved_at": "2026-12-09T11:06:49.889Z"
+  },
+  "posthog": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/PostHog/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/posthog/",
+    "retrieved_at": "2026-12-09T11:06:50.024Z"
+  },
+  "poetry": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/poetry/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/poetry/",
+    "retrieved_at": "2026-12-09T11:06:50.152Z"
+  },
+  "crashtest": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/poetry/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/crashtest/",
+    "retrieved_at": "2026-12-09T11:06:50.276Z"
+  },
+  "opentelemetry-instrumentation-threading": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/opentelemetry/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/opentelemetry-instrumentation-threading/",
+    "retrieved_at": "2026-12-09T11:06:50.302Z"
+  },
+  "trio": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/trio/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/trio/",
+    "retrieved_at": "2026-12-09T11:06:50.436Z"
+  },
+  "msgspec": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/msgspec/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/msgspec/",
+    "retrieved_at": "2026-12-09T11:07:42.744Z"
+  },
+  "jupyterlab": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/jupyter/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/jupyterlab/",
+    "retrieved_at": "2026-12-09T11:06:50.622Z"
+  },
+  "genai-prices": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pydantic/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/genai-prices/",
+    "retrieved_at": "2026-12-09T11:06:50.743Z"
+  },
+  "jupyterlab-server": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/jupyter/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/jupyterlab-server/",
+    "retrieved_at": "2026-12-09T11:06:50.860Z"
+  },
+  "logfire-api": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pydantic/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/logfire-api/",
+    "retrieved_at": "2026-12-09T11:07:39.170Z"
+  },
+  "nvidia-nccl-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-nccl-cu12/",
+    "retrieved_at": "2026-12-09T11:06:51.117Z"
+  },
+  "nvidia-nccl-cu13": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-nccl-cu13/",
+    "retrieved_at": "2026-12-09T11:06:51.236Z"
+  },
+  "pymupdf-layout": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/Artifex/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/pymupdf-layout/",
+    "retrieved_at": "2026-12-09T11:06:51.356Z"
+  },
+  "nvidia-cudnn-cu13": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cudnn-cu13/",
+    "retrieved_at": "2026-12-09T11:06:51.476Z"
+  },
+  "nvidia-cublas": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cublas/",
+    "retrieved_at": "2026-12-09T11:06:51.594Z"
+  },
+  "cuda-toolkit": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/cuda-toolkit/",
+    "retrieved_at": "2026-12-09T11:06:51.621Z"
+  },
+  "nvidia-nvjitlink": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-nvjitlink/",
+    "retrieved_at": "2026-12-09T11:06:51.743Z"
+  },
+  "nvidia-nvshmem-cu13": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-nvshmem-cu13/",
+    "retrieved_at": "2026-12-09T11:06:51.873Z"
+  },
+  "nvidia-cuda-nvrtc": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cuda-nvrtc/",
+    "retrieved_at": "2026-12-09T11:06:51.997Z"
+  },
+  "nvidia-cufft": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cufft/",
+    "retrieved_at": "2026-12-09T11:06:52.309Z"
+  },
+  "nvidia-cusparselt-cu13": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cusparselt-cu13/",
+    "retrieved_at": "2026-12-09T11:07:34.551Z"
+  },
+  "nvidia-cusolver": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cusolver/",
+    "retrieved_at": "2026-12-09T11:06:52.558Z"
+  },
+  "nvidia-cusparse": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cusparse/",
+    "retrieved_at": "2026-12-09T11:06:52.675Z"
+  },
+  "nvidia-cuda-runtime": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cuda-runtime/",
+    "retrieved_at": "2026-12-09T11:06:52.794Z"
+  },
+  "nvidia-cuda-cupti": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cuda-cupti/",
+    "retrieved_at": "2026-12-09T11:07:40.571Z"
+  },
+  "nvidia-cufile": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cufile/",
+    "retrieved_at": "2026-12-09T11:06:52.950Z"
+  },
+  "nvidia-nvtx": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-nvtx/",
+    "retrieved_at": "2026-12-09T11:07:48.013Z"
+  },
+  "nvidia-curand": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-curand/",
+    "retrieved_at": "2026-12-09T11:07:44.146Z"
+  },
+  "maxminddb": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/maxmind/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/maxminddb/",
+    "retrieved_at": "2026-12-09T11:06:53.295Z"
+  },
+  "nvidia-cudnn-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cudnn-cu12/",
+    "retrieved_at": "2026-12-09T11:07:37.301Z"
+  },
+  "nvidia-cublas-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cublas-cu12/",
+    "retrieved_at": "2026-12-09T11:06:53.543Z"
+  },
+  "nvidia-cuda-nvrtc-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cuda-nvrtc-cu12/",
+    "retrieved_at": "2026-12-09T11:06:53.662Z"
+  },
+  "nvidia-cufft-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cufft-cu12/",
+    "retrieved_at": "2026-12-09T11:06:53.784Z"
+  },
+  "nvidia-cusparse-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cusparse-cu12/",
+    "retrieved_at": "2026-12-09T11:07:46.846Z"
+  },
+  "nvidia-cusolver-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cusolver-cu12/",
+    "retrieved_at": "2026-12-09T11:07:49.376Z"
+  },
+  "nvidia-nvjitlink-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-nvjitlink-cu12/",
+    "retrieved_at": "2026-12-09T11:06:54.168Z"
+  },
+  "tox": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/tox/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/tox/",
+    "retrieved_at": "2026-12-09T11:06:54.296Z"
+  },
+  "nvidia-cuda-runtime-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cuda-runtime-cu12/",
+    "retrieved_at": "2026-12-09T11:06:54.420Z"
+  },
+  "nvidia-curand-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-curand-cu12/",
+    "retrieved_at": "2026-12-09T11:07:28.979Z"
+  },
+  "nvidia-cuda-cupti-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cuda-cupti-cu12/",
+    "retrieved_at": "2026-12-09T11:06:54.684Z"
+  },
+  "nvidia-nvtx-cu12": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-nvtx-cu12/",
+    "retrieved_at": "2026-12-09T11:07:31.768Z"
+  },
+  "twisted": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/twisted/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/Twisted/",
+    "retrieved_at": "2026-12-09T11:07:45.438Z"
+  },
+  "nvidia-cuda-cccl": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/nvidia/"
+    ],
+    "corporate_backing": "positive",
+    "corporate_entity": "NVIDIA",
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/nvidia-cuda-cccl/",
+    "retrieved_at": "2026-12-09T11:06:55.071Z"
+  },
+  "logfire-sdk": {
+    "proposed_operational_group": "organized",
+    "basis": "registered_PyPI_organization_owner",
+    "organization_urls": [
+      "https://pypi.org/org/pydantic/"
+    ],
+    "corporate_backing": "not_established",
+    "corporate_entity": null,
+    "registry_account_count": null,
+    "historical_snapshot_update": false,
+    "source_url": "https://pypi.org/project/logfire-sdk/",
+    "retrieved_at": "2026-12-09T11:07:35.997Z"
+  }
+}

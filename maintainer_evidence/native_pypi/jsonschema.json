@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/jsonschema/",
+  "title": "jsonschema \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/jsonschema/",
+      "label": "JSON Schema"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:33.155Z",
+  "source_sha256": "846df1dab4360ec800a97694d138a6593cb470d0dbaa31a0bcfab9c7b810841a",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "jsonschema",
+  "status": 200
+}

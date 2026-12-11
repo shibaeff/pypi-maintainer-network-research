@@ -1,0 +1,30 @@
+{
+  "name": "Twisted",
+  "version": "26.10.0",
+  "summary": "An asynchronous networking framework written in Python",
+  "project_urls": {
+    "Changelog": "https://github.com/twisted/twisted/blob/HEAD/NEWS.rst",
+    "Documentation": "https://docs.twisted.org/",
+    "Funding-GitHub": "https://github.com/sponsors/twisted",
+    "Funding-PSF": "https://psfmember.org/civicrm/contribute/transact/?reset=1&id=44",
+    "Homepage": "https://twisted.org/",
+    "Issues": "https://github.com/twisted/twisted/issues",
+    "Source": "https://github.com/twisted/twisted"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "Twisted is an MIT-licensed open source project with its ongoing development made possible entirely by the support of community and these awesome sponsors.",
+    "Twisted supports all major system event loops -- ``select`` (all platforms), ``poll`` (most POSIX platforms), ``epoll`` (Linux), ``kqueue`` (FreeBSD, macOS), IOCP (Windows), and various GUI event loops (GTK+2/3, Qt, wxWidgets).",
+    "Third-party reactors can plug into Twisted, and provide support for additional event loops.",
+    "Documentation and Support"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/twisted/json",
+    "retrieval_timestamp": "2026-12-09T11:04:32.006234+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/twisted/json",
+    "raw_sha256": "769c37907d0b5177e26b81797f5fa5afb8550c0da7a3f546b9cc37152760a7f6",
+    "raw_bytes": 246659
+  }
+}

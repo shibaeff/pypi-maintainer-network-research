@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-cufft",
+  "version": "12.5.0.65",
+  "summary": "CUFFT native runtime libraries",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cufft/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.861674+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufft/json",
+    "raw_sha256": "c63a97e8e26a87b4b119afbb9d4c7f7061cd118c17dbba543671df70265f0038",
+    "raw_bytes": 47048
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

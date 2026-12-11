@@ -1,0 +1,31 @@
+{
+  "name": "pymupdf",
+  "version": "2.2",
+  "summary": "A high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents.",
+  "project_urls": {
+    "Changelog": "https://pymupdf.readthedocs.io/en/latest/changes.html",
+    "Documentation": "https://pymupdf.readthedocs.io/",
+    "Source": "https://github.com/pymupdf/pymupdf",
+    "Tracker": "https://github.com/pymupdf/PyMuPDF/issues"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "[![Discord](https://img.shields.io/discord/770681584617652264?color=6A7EC2&logo=discord&logoColor=ffffff)](https://artifex.com/discord/artifex?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=discord)",
+    "[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-007ec6)](https://huggingface.co/artifex-software)",
+    "> PyMuPDF uses the ONNX Runtime for certain layout analysis features - ensure your Python environment can support it. For more details see [PyMuPDF Layout & ONNX Runtime](https://pymupdf.readthedocs.io/en/latest/rag.html#pymupdf-layout-and-onnx-runtime?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=documentation_community&utm_term=installation)",
+    "| `pymupdf-office` | Adds Office document support |",
+    "| `rapidocr` | OCR engine ([recommended](#ocr-support)) |",
+    "# Office support",
+    "## OCR Support",
+    "## Supported File Formats"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/pymupdf/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.862953+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/pymupdf/json",
+    "raw_sha256": "91db98df2ae47e0c8a011e6732b714e5ea1a293f6102576c3f31c13da57501bc",
+    "raw_bytes": 2552748
+  }
+}

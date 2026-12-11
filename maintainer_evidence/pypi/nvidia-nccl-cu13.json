@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-nccl-cu13",
+  "version": "2.32.7",
+  "summary": "NVIDIA Collective Communication Library (NCCL) Runtime",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "NCCL (pronounced \"Nickel\") is a stand-alone library of standard collective communication routines for GPUs, implementing all-reduce, all-gather, reduce, broadcast, and reduce-scatter. It has been optimized to achieve high bandwidth on any platform using PCIe, NVLink, NVswitch, as well as networking using InfiniBand Verbs or TCP/IP sockets."
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-nccl-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.031360+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nccl-cu13/json",
+    "raw_sha256": "b3ed298f492197e760af7e67650b95eddb02f1d5024dfa439d3a7b409d709246",
+    "raw_bytes": 30310
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

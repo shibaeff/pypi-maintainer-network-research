@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cuda-nvrtc-cu12",
+  "version": "12.9.86",
+  "summary": "NVRTC native runtime libraries",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "NVRTC native runtime libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cuda-nvrtc-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.143985+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-nvrtc-cu12/json",
+    "raw_sha256": "04b3ac9b8bc1c5dce9b2e1b40a9bb670e5a14ad0a03b68ca96020cc6818fdd45",
+    "raw_bytes": 55864
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

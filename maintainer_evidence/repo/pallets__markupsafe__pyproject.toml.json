@@ -1,0 +1,18 @@
+{
+  "repository": "pallets/markupsafe",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:38.743696+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/pyproject.toml",
+    "raw_sha256": "d6b94472e74f46bf0e6bb6773ebf27b23d4ca9f6204671a6b5e4095cbc196948",
+    "raw_bytes": 5379
+  },
+  "explicit_project_maintainers": [
+    "Pallets"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Pallets\"]"
+  ]
+}

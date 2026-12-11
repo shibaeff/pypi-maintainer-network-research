@@ -1,0 +1,14 @@
+{
+  "repository": "python-jsonschema/jsonschema",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/python-jsonschema/jsonschema/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:41.610916+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/python-jsonschema/jsonschema/HEAD/pyproject.toml",
+    "raw_sha256": "009fd631b4b99b016ff62d486f5b0975e1845fe16f0299ddf19db4c4b41499ac",
+    "raw_bytes": 6876
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

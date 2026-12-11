@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-cusolver",
+  "version": "12.4.2.4",
+  "summary": "CUDA solver native runtime libraries",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cusolver/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.936251+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusolver/json",
+    "raw_sha256": "be1c788faa411d25e48150565fdae97456fc779a9c6167ba315d76c442df991f",
+    "raw_bytes": 52224
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

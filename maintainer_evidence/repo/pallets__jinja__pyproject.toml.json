@@ -1,0 +1,18 @@
+{
+  "repository": "pallets/jinja",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:38.229175+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/pyproject.toml",
+    "raw_sha256": "b62064bf51527e22712e9b307c6948ce7261ef9cca65d7d7e5c0e0996630dcb3",
+    "raw_bytes": 4567
+  },
+  "explicit_project_maintainers": [
+    "Pallets"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Pallets\"]"
+  ]
+}

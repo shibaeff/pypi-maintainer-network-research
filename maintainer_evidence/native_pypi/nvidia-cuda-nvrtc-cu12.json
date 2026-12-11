@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cuda-nvrtc-cu12",
+  "status": 200,
+  "title": "nvidia-cuda-nvrtc-cu12 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cuda-nvrtc-cu12/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "adda39769fd9cf8efae7995943b914a78653d85435ee2307d61c1a3d9e68a05c",
+  "retrieved_at": "2026-12-09T11:06:53.662Z"
+}

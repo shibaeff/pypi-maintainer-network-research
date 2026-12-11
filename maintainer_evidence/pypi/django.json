@@ -1,0 +1,27 @@
+{
+  "name": "Django",
+  "version": "6.1.4",
+  "summary": "A high-level Python web framework that encourages rapid development and clean, pragmatic design.",
+  "project_urls": {
+    "Documentation": "https://docs.djangoproject.com/",
+    "Funding": "https://www.djangoproject.com/fundraising/",
+    "Homepage": "https://www.djangoproject.com/",
+    "Release notes": "https://docs.djangoproject.com/en/stable/releases/",
+    "Source": "https://github.com/django/django",
+    "Tracker": "https://code.djangoproject.com/"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "Supporting the Development of Django",
+    "If you depend on Django, remember to support the Django Software Foundation: https://www.djangoproject.com/fundraising/"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/django/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.497257+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/django/json",
+    "raw_sha256": "570edaf0ef86fe9d59a26428bad6880621d475f2adb5fe56fb468fa2150ea6ca",
+    "raw_bytes": 635213
+  }
+}

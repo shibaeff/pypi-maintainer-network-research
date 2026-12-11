@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cufft-cu12",
+  "version": "11.4.1.4",
+  "summary": "CUFFT native runtime libraries",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "CUFFT native runtime libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cufft-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.240195+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufft-cu12/json",
+    "raw_sha256": "35d5855f31b9c08ac4208913a7f9733c9ace2029738ac16dcc457b2011a73a2c",
+    "raw_bytes": 52936
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

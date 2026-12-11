@@ -1,0 +1,27 @@
+{
+  "name": "referencing",
+  "version": "0.37.0",
+  "summary": "JSON Referencing + Python",
+  "project_urls": {
+    "Changelog": "https://referencing.readthedocs.io/en/stable/changes/",
+    "Documentation": "https://referencing.readthedocs.io/",
+    "Funding": "https://github.com/sponsors/Julian",
+    "Homepage": "https://github.com/python-jsonschema/referencing",
+    "Issues": "https://github.com/python-jsonschema/referencing/issues/",
+    "Source": "https://github.com/python-jsonschema/referencing",
+    "Tidelift": "https://tidelift.com/subscription/pkg/pypi-referencing?utm_source=pypi-referencing&utm_medium=referral&utm_campaign=pypi-link"
+  },
+  "home_page": "",
+  "description_snippets": [
+    ":alt: Supported Python versions"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/referencing/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.953619+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/referencing/json",
+    "raw_sha256": "8cade92a4e786c196bbfad784526a6344d77f0d4ff54970e8ed448085c4556d6",
+    "raw_bytes": 172466
+  }
+}

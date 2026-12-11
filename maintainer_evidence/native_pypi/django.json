@@ -1,0 +1,16 @@
+{
+  "package": "django",
+  "status": 200,
+  "title": "Django \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/Django/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/django/",
+      "label": "Django Software Foundation"
+    }
+  ],
+  "source_sha256": "6e1fc279e2a1d4d27919c1e16f01caf7d41fe366a058f9b50e637a81538535d0",
+  "retrieved_at": "2026-12-09T11:06:49.889Z"
+}

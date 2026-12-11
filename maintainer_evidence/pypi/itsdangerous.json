@@ -1,0 +1,26 @@
+{
+  "name": "itsdangerous",
+  "version": "2.2.0",
+  "summary": "Safely pass data to untrusted environments and back.",
+  "project_urls": {
+    "Changes": "https://itsdangerous.palletsprojects.com/changes/",
+    "Chat": "https://discord.gg/pallets",
+    "Documentation": "https://itsdangerous.palletsprojects.com/",
+    "Donate": "https://palletsprojects.com/donate",
+    "Source": "https://github.com/pallets/itsdangerous/"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "The Pallets organization develops and supports ItsDangerous and other",
+    "users, and allow the maintainers to devote more time to the projects,"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/itsdangerous/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.575143+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/itsdangerous/json",
+    "raw_sha256": "ded24c79f1c64c9d01948931f45efe6fce2cef68ca075cd9299f5893602ad16c",
+    "raw_bytes": 32101
+  }
+}

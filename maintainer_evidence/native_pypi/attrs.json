@@ -1,0 +1,16 @@
+{
+  "package": "attrs",
+  "status": 200,
+  "title": "attrs \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/attrs/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/attrs/",
+      "label": "The attrs Cabal"
+    }
+  ],
+  "source_sha256": "7b0c8360532e1f1586a34257dc71b9d5ebdadcbcda4c7a55bc549b417cfc84e2",
+  "retrieved_at": "2026-12-09T11:06:47.552Z"
+}

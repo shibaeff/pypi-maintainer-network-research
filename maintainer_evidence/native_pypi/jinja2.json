@@ -1,0 +1,16 @@
+{
+  "package": "jinja2",
+  "status": 200,
+  "title": "Jinja2 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/Jinja2/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pallets/",
+      "label": "Pallets Projects"
+    }
+  ],
+  "source_sha256": "05c04989e71108ed5cc182e140e6a3f755785b22ba7274bdfc3ec0799b3a1348",
+  "retrieved_at": "2026-12-09T11:06:47.872Z"
+}

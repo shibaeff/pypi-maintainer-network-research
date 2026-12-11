@@ -1,0 +1,16 @@
+{
+  "package": "itsdangerous",
+  "status": 200,
+  "title": "itsdangerous \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/itsdangerous/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pallets/",
+      "label": "Pallets Projects"
+    }
+  ],
+  "source_sha256": "71c20a9da5d337c4d571086dc177e3769bc63dbc10081635fa94e9281913233a",
+  "retrieved_at": "2026-12-09T11:06:48.822Z"
+}

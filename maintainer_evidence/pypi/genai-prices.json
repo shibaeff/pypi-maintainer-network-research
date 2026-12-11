@@ -1,0 +1,30 @@
+{
+  "name": "genai-prices",
+  "version": "0.3.0",
+  "summary": "Calculate prices for calling LLM inference APIs.",
+  "project_urls": {
+    "Changelog": "https://github.com/pydantic/genai-prices/releases",
+    "Homepage": "https://github.com/pydantic/genai-prices",
+    "Source": "https://github.com/pydantic/genai-prices"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "<a href=\"https://github.com/pydantic/genai-prices/actions/workflows/ci.yml?query=branch%3Amain\"><img src=\"https://github.com/pydantic/genai-prices/actions/workflows/ci.yml/badge.svg?event=push\" alt=\"CI\"></a>",
+    "<a href=\"https://coverage-badge.samuelcolvin.workers.dev/redirect/pydantic/genai-prices\"><img src=\"https://coverage-badge.samuelcolvin.workers.dev/pydantic/genai-prices.svg\" alt=\"Coverage\"></a>",
+    "<a href=\"https://github.com/pydantic/genai-prices\"><img src=\"https://img.shields.io/pypi/pyversions/genai-prices.svg\" alt=\"versions\"></a>",
+    "<a href=\"https://github.com/pydantic/genai-prices/blob/main/LICENSE\"><img src=\"https://img.shields.io/github/license/pydantic/genai-prices.svg\" alt=\"license\"></a>",
+    "<a href=\"https://logfire.pydantic.dev/docs/join-slack/\"><img src=\"https://img.shields.io/badge/Slack-Join%20Slack-4A154B?logo=slack\" alt=\"Join Slack\" /></a>",
+    "Python package for <a href=\"https://github.com/pydantic/genai-prices\">github.com/pydantic/genai-prices</a>.",
+    "See [the project README](https://github.com/pydantic/genai-prices?tab=readme-ov-file#warning) for more information.",
+    "OpenAI variants cover `flex`, `priority`, and `fast` where the published rate table supports them."
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/genai-prices/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.668412+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/genai-prices/json",
+    "raw_sha256": "e806a03c55ed670aaf9eb502b149871f5f3dff3d270b9f4986e60c77e712a15f",
+    "raw_bytes": 143809
+  }
+}

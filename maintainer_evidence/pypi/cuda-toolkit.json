@@ -1,0 +1,31 @@
+{
+  "name": "cuda-toolkit",
+  "version": "13.5.1",
+  "summary": "CUDA Toolkit meta-package",
+  "project_urls": {
+    "documentation": "https://docs.nvidia.com/cuda/",
+    "homepage": "https://developer.nvidia.com/cuda-toolkit"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "### [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)",
+    "> The NVIDIA CUDA Toolkit provides a development environment for creating high-performance, GPU-accelerated applications. With it, you can develop, optimize, and deploy your applications on GPU-accelerated embedded systems, desktop workstations, enterprise data centers, cloud-based platforms, and supercomputers. The toolkit includes GPU-accelerated libraries, debugging and optimization tools, a C/C++ compiler, and a runtime library.",
+    "The `cuda-toolkit` package is a meta-package (a package that contains no software and only installs other packages) to install all or part of the NVIDIA CUDA Toolkit.",
+    "For instructions on how to use the `cuda-toolkit` package, please refer to the [NVIDIA CUDA Toolkit documentation](https://docs.nvidia.com/cuda/) and follow the installation guide for your platform. A summary of usage is also available below.",
+    "| cccl | nvidia-cuda-cccl | 13.3.5.0.6 |",
+    "| crt | nvidia-cuda-crt | 13.5.79 |",
+    "| cublas | nvidia-cublas | 13.11.0.59 |",
+    "| cudart | nvidia-cuda-runtime | 13.5.76 |"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/cuda-toolkit/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.468012+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/cuda-toolkit/json",
+    "raw_sha256": "08eb1c6ddbf9373dbbe966cd6c9cc9fe87ba876e0cd1618fbadcfc25b138d648",
+    "raw_bytes": 62829
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

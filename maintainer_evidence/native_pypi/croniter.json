@@ -1,0 +1,16 @@
+{
+  "package": "croniter",
+  "status": 200,
+  "title": "croniter \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/croniter/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pallets-eco/",
+      "label": "Pallets Community Ecosystem"
+    }
+  ],
+  "source_sha256": "5ca93bc4c2eba317df044ec454f59a660defb88f56113fe77e925f0d4d5b99ed",
+  "retrieved_at": "2026-12-09T11:06:49.476Z"
+}

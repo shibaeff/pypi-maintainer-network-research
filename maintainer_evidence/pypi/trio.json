@@ -1,0 +1,23 @@
+{
+  "name": "trio",
+  "version": "0.35.0",
+  "summary": "A friendly Python library for async concurrency and I/O",
+  "project_urls": {
+    "Changelog": "https://trio.readthedocs.io/en/latest/history.html",
+    "Documentation": "https://trio.readthedocs.io/",
+    "Homepage": "https://github.com/python-trio/trio"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "some kind of Python 3.10-or-better (CPython or `currently maintained versions of"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/trio/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.201921+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/trio/json",
+    "raw_sha256": "6e8dc74c792cab8d375f34715b45d78acc0c1bea8f88dbebbfda4a03efd2aa61",
+    "raw_bytes": 78250
+  }
+}

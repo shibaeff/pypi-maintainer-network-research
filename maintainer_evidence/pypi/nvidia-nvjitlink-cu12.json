@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-nvjitlink-cu12",
+  "version": "12.9.86",
+  "summary": "Nvidia JIT LTO Library",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "NVIDIA compiler library for JIT LTO functionality."
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-nvjitlink-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.520766+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvjitlink-cu12/json",
+    "raw_sha256": "81efa66c42b3cb81866d963c68ce363dcd542bc9075e40d1a070317dd2913c7e",
+    "raw_bytes": 54020
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

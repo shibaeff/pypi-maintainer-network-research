@@ -1,0 +1,16 @@
+{
+  "package": "click",
+  "status": 200,
+  "title": "click \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/click/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pallets/",
+      "label": "Pallets Projects"
+    }
+  ],
+  "source_sha256": "82ab075b1d2f49b3b3b3f58d7781f12b885ebe8eb4752d69496db86a37687497",
+  "retrieved_at": "2026-12-09T11:06:47.498Z"
+}

@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cuda-cccl",
+  "status": 200,
+  "title": "nvidia-cuda-cccl \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cuda-cccl/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "f433b14f2d79ee71745a983878c8fb9a4740ff1aed34f336a8e14075b9386cb6",
+  "retrieved_at": "2026-12-09T11:06:55.071Z"
+}

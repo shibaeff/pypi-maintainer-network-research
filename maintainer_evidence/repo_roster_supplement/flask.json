@@ -1,0 +1,22 @@
+{
+  "package": "flask",
+  "retrieved_at": "2026-12-09T11:05:25.888585+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/pallets/flask/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 1,
+      "distinct_named_entries": 1,
+      "names": [
+        "Pallets"
+      ],
+      "source_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "pallets/flask"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "jsonschema-specifications",
+  "status": 200,
+  "title": "jsonschema-specifications \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/jsonschema-specifications/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/jsonschema/",
+      "label": "JSON Schema"
+    }
+  ],
+  "source_sha256": "6561a183068ed84d61a3518d427aa7512b023074141d032e04170bb1964292d8",
+  "retrieved_at": "2026-12-09T11:06:48.264Z"
+}

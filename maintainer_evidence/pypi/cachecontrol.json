@@ -1,0 +1,23 @@
+{
+  "name": "CacheControl",
+  "version": "0.15.0",
+  "summary": "httplib2 caching for requests",
+  "project_urls": {
+    "Homepage": "https://pypi.org/project/CacheControl/",
+    "Issues": "https://github.com/psf/cachecontrol/issues",
+    "Source": "https://github.com/psf/cachecontrol"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "It was written because httplib2's better support for caching is often"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/cachecontrol/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.109934+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/cachecontrol/json",
+    "raw_sha256": "7448b715dc2f8d9763c1b63981d0e911e744b647b0e3dddce7a3c278d8e1383c",
+    "raw_bytes": 58491
+  }
+}

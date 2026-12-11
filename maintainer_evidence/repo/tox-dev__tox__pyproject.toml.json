@@ -1,0 +1,20 @@
+{
+  "repository": "tox-dev/tox",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/tox-dev/tox/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:44.537405+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/tox-dev/tox/HEAD/pyproject.toml",
+    "raw_sha256": "89f642a20e1c4a4c088070264d8eb8fecfaa44f7a9893e6a5359776633e8e700",
+    "raw_bytes": 11293
+  },
+  "explicit_project_maintainers": [
+    "Bernát Gábor",
+    "Jürgen Gmach",
+    "Rahul Devikar"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Bern\\u00e1t G\\u00e1bor\", \"J\\u00fcrgen Gmach\", \"Rahul Devikar\"]"
+  ]
+}

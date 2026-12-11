@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-cuda-nvrtc",
+  "version": "13.5.79",
+  "summary": "CUDA NVRTC",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cuda-nvrtc/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.835847+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-nvrtc/json",
+    "raw_sha256": "2416162227fe5344b64380db67432616f8bd90171f345dbac6032a580445c562",
+    "raw_bytes": 47044
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

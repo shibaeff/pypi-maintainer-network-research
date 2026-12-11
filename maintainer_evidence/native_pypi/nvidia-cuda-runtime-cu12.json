@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cuda-runtime-cu12",
+  "status": 200,
+  "title": "nvidia-cuda-runtime-cu12 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cuda-runtime-cu12/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "4b70598cf45feec3f5b7fd391327f08de76fc99d38a049bd6b99d819530f12b0",
+  "retrieved_at": "2026-12-09T11:06:54.420Z"
+}

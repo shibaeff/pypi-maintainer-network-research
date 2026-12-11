@@ -1,0 +1,30 @@
+{
+  "name": "litellm",
+  "version": "1.113.0",
+  "summary": "Library to easily interface with LLM API providers",
+  "project_urls": {
+    "Documentation": "https://docs.litellm.ai",
+    "Homepage": "https://litellm.ai",
+    "Repository": "https://github.com/BerriAI/litellm"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "<a href=\"https://render.com/deploy?repo=https://github.com/BerriAI/litellm&amp;blueprintPath=litellm/deploy/render/render.yaml\" target=\"_blank\" rel=\"nofollow\"><img src=\"https://render.com/images/deploy-to-render-button.svg\" alt=\"Deploy to Render\" height=\"40\"></a>",
+    "<a href=\"https://ssh.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https%3A%2F%2Fgithub.com%2FBerriAI%2Fterraform-google-litellm&cloudshell_git_branch=v1.105.0&cloudshell_workspace=examples%2Fdefault&cloudshell_tutorial=TUTORIAL.md&cloudshell_image=gcr.io/ds-artifacts-cloudshell/deploystack_custom_image&shellonly=true\" target=\"_blank\" rel=\"nofollow\"><img src=\"./.github/deploy-on-gcp.png\" alt=\"Deploy on GCP\" height=\"40\"></a>",
+    "<a href=\"https://github.com/BerriAI/litellm\" target=\"_blank\">",
+    "<img src=\"https://img.shields.io/github/stars/BerriAI/litellm.svg?style=social\" alt=\"GitHub Stars\">",
+    "<a href=\"https://www.ycombinator.com/companies/berriai\">",
+    "<a href=\"https://www.litellm.ai/support\">",
+    "<a href=\"https://codspeed.io/BerriAI/litellm?utm_source=badge\">",
+    "[**Jump to Supported LLM Providers**](https://docs.litellm.ai/docs/providers)"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/litellm/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.056088+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/litellm/json",
+    "raw_sha256": "a9da51f03f2a5d445fafdc7c9c8339a3a1584cee2e47755253ebde3672cf129c",
+    "raw_bytes": 2469904
+  }
+}

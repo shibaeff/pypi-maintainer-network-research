@@ -1,0 +1,16 @@
+{
+  "package": "sniffio",
+  "status": 200,
+  "title": "sniffio \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/sniffio/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/trio/",
+      "label": "The Trio Collective"
+    }
+  ],
+  "source_sha256": "cdb210b230acbfc45a6de2fd0b9c9002efce99a2fb9f97808c0f59e6c3ce2382",
+  "retrieved_at": "2026-12-09T11:06:48.382Z"
+}

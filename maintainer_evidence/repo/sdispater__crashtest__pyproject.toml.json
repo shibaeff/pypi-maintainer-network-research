@@ -1,0 +1,14 @@
+{
+  "repository": "sdispater/crashtest",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/sdispater/crashtest/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:43.127064+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/sdispater/crashtest/HEAD/pyproject.toml",
+    "raw_sha256": "f5a410596e5b7fab6dd69ee85a15f99c1094b3030ed798f4541662be3bba046e",
+    "raw_bytes": 1183
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

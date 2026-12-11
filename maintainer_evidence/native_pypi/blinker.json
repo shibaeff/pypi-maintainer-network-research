@@ -1,0 +1,16 @@
+{
+  "package": "blinker",
+  "status": 200,
+  "title": "blinker \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/blinker/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pallets-eco/",
+      "label": "Pallets Community Ecosystem"
+    }
+  ],
+  "source_sha256": "329dae78dbf812bff8e02ef6ca049f790eb85e7053ede067573e5b781d4c3f15",
+  "retrieved_at": "2026-12-09T11:06:49.026Z"
+}

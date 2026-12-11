@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cublas",
+  "status": 200,
+  "title": "nvidia-cublas \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cublas/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "83f5cc83ec51c9b4cdc1ae53a3e17d36a2e84d9d5fa9552fae235a0f292812ea",
+  "retrieved_at": "2026-12-09T11:06:51.594Z"
+}

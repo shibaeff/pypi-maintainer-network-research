@@ -1,0 +1,24 @@
+{
+  "name": "jupyterlab-pygments",
+  "version": "0.3.0",
+  "summary": "Pygments theme using JupyterLab CSS variables",
+  "project_urls": {
+    "Bug Tracker": "https://github.com/jupyterlab/jupyterlab_pygments/issues",
+    "Homepage": "https://github.com/jupyterlab/jupyterlab_pygments",
+    "Repository": "https://github.com/jupyterlab/jupyterlab_pygments.git"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "theme defined in the NPM package [@jupyterlab/codemirror](https://www.npmjs.com/package/@jupyterlab/codemirror). Supported versions for `@jupyterlab/codemirror`'s CSS include `0.19.1`, `^1.0`, and, `^2.0`.",
+    "`jupyterlab_pygments` uses a shared copyright model that enables all contributors to maintain the"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/jupyterlab-pygments/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.574440+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jupyterlab-pygments/json",
+    "raw_sha256": "86e2590035983aa00251b0874fcdd67ad2dbd8c7f5e826f296a1a0101ab599ed",
+    "raw_bytes": 17398
+  }
+}

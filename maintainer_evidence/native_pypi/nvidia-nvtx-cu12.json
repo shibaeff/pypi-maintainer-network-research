@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/nvidia-nvtx-cu12/",
+  "title": "nvidia-nvtx-cu12 \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:31.768Z",
+  "source_sha256": "7d082e5011b1315f1134862c48bfa15f87bd6540bea3d90b76c9316a7438edd1",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "nvidia-nvtx-cu12",
+  "status": 200
+}

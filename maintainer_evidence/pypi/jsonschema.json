@@ -1,0 +1,29 @@
+{
+  "name": "jsonschema",
+  "version": "4.26.0",
+  "summary": "An implementation of JSON Schema validation for Python",
+  "project_urls": {
+    "Changelog": "https://github.com/python-jsonschema/jsonschema/blob/main/CHANGELOG.rst",
+    "Documentation": "https://python-jsonschema.readthedocs.io/",
+    "Funding": "https://github.com/sponsors/Julian",
+    "Homepage": "https://github.com/python-jsonschema/jsonschema",
+    "Issues": "https://github.com/python-jsonschema/jsonschema/issues/",
+    "Source": "https://github.com/python-jsonschema/jsonschema",
+    "Tidelift": "https://tidelift.com/subscription/pkg/pypi-jsonschema?utm_source=pypi-jsonschema&utm_medium=referral&utm_campaign=pypi-link"
+  },
+  "home_page": "",
+  "description_snippets": [
+    ":alt: Supported Python versions",
+    "* Full support for `Draft 2020-12 <https://python-jsonschema.readthedocs.io/en/latest/api/jsonschema/validators/#jsonschema.validators.Draft202012Validator>`_, `Draft 2019-09 <https://python-jsonschema.readthedocs.io/en/latest/api/jsonschema/validators/#jsonschema.validators.Draft201909Validator>`_, `Draft 7 <https://python-jsonschema.readthedocs.io/en/latest/api/jsonschema/validators/#jsonschema.validators.Draft7Validator>`_, `Draft 6 <https://python-jsonschema.readthedocs.io/en/latest/api/jsonschema/validators/#jsonschema.validators.Draft6Validator>`_, `Draft 4 <https://python-jsonschema.readthedocs.io/en/latest/api/jsonschema/validators/#jsonschema.validators.Draft4Validator>`_ and `Draft 3 <https://python-jsonschema.readthedocs.io/en/latest/api/jsonschema/validators/#jsonschema.validators.Draft3Validator>`_",
+    "And for companies who appreciate ``jsonschema`` and its continued support and growth, ``jsonschema`` is also now supportable via `TideLift <https://tidelift.com/subscription/pkg/pypi-jsonschema?utm_source=pypi-jsonschema&utm_medium=referral&utm_campaign=readme>`_."
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/jsonschema/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.964284+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jsonschema/json",
+    "raw_sha256": "697a0d4384e479461a5c84357a5d0d495dd1aeec1f42ad13ae7209112faaaec9",
+    "raw_bytes": 178092
+  }
+}

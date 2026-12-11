@@ -1,0 +1,24 @@
+{
+  "status": "Historical aggregate from unavailable identity-bearing input; not recomputed from public graph.",
+  "counts": {
+    "source_by_type": {
+      "github/unknown_org": 373,
+      "github/community": 27,
+      "pypi_org/unknown_org": 194,
+      "email_domain/unknown_domain": 163,
+      "github/foundation": 3,
+      "pypi_org/community": 22,
+      "none/individual": 181,
+      "github/company": 90,
+      "pypi_org/company": 4,
+      "email_domain/company": 2
+    },
+    "mapped_by_source": {
+      "github": 120,
+      "pypi_org": 26,
+      "email_domain": 2
+    },
+    "github_registry_name_matches": 236,
+    "github_registry_warning": "Literal username equality is not verified identity or affiliation; repository ownership is separate from registry publishing roles. No live independent validation."
+  }
+}

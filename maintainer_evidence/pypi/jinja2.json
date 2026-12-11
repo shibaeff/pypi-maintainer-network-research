@@ -1,0 +1,28 @@
+{
+  "name": "Jinja2",
+  "version": "3.1.6",
+  "summary": "A very fast and expressive template engine.",
+  "project_urls": {
+    "Changes": "https://jinja.palletsprojects.com/changes/",
+    "Chat": "https://discord.gg/pallets",
+    "Documentation": "https://jinja.palletsprojects.com/",
+    "Donate": "https://palletsprojects.com/donate",
+    "Source": "https://github.com/pallets/jinja/"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "-   AsyncIO support for generating templates and calling async",
+    "-   I18N support with Babel.",
+    "The Pallets organization develops and supports Jinja and other popular",
+    "allow the maintainers to devote more time to the projects, [please"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/jinja2/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.799403+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jinja2/json",
+    "raw_sha256": "f944a0ab4808f42bd0523158b2a78d2638eee650f664ccd9a9a3d6630a298bd4",
+    "raw_bytes": 78076
+  }
+}

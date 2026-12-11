@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/Twisted/",
+  "title": "Twisted \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/twisted/",
+      "label": "Twisted"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:45.438Z",
+  "source_sha256": "90daae74b828f9496d101e96ee9f4a70b075e2bf808641a504300fcd66c1699a",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "twisted",
+  "status": 200
+}

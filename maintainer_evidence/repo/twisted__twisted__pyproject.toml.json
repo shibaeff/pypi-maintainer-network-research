@@ -1,0 +1,14 @@
+{
+  "repository": "twisted/twisted",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/twisted/twisted/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:45.083576+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/twisted/twisted/HEAD/pyproject.toml",
+    "raw_sha256": "51e846896b8eb935b57d5a8a4976be9c6323fac38ce2336aaef7767da06b3fbc",
+    "raw_bytes": 27312
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

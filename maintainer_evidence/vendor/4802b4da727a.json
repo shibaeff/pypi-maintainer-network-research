@@ -1,0 +1,10 @@
+{
+  "url": "https://docs.nvidia.com/nvshmem/api/using.html",
+  "retrieval_timestamp": "2026-12-09T11:07:27.755131+00:00",
+  "http_status": 200,
+  "final_url": "https://docs.nvidia.com/nvshmem/api/using.html",
+  "raw_sha256": "86ea46fff0b59a6b6216b25f0e67db07876976d17ae9ba78dc8deb33afaffc1e",
+  "raw_bytes": 330,
+  "source_type": "official_vendor_documentation",
+  "quotes": []
+}

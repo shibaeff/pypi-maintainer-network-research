@@ -1,0 +1,26 @@
+{
+  "name": "jupyterlab-server",
+  "version": "2.29.0",
+  "summary": "A set of server components for JupyterLab and JupyterLab like applications.",
+  "project_urls": {
+    "Documentation": "https://jupyterlab-server.readthedocs.io",
+    "Funding": "https://numfocus.org/donate-to-jupyter",
+    "Homepage": "https://jupyterlab-server.readthedocs.io",
+    "Source": "https://github.com/jupyterlab/jupyterlab_server",
+    "Tracker": "https://github.com/jupyterlab/jupyterlab_server/issues"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "# jupyterlab server",
+    "[![Build Status](https://github.com/jupyterlab/jupyterlab_server/workflows/Tests/badge.svg?branch=master)](https://github.com/jupyterlab/jupyterlab_server/actions?query=branch%3Amaster+workflow%3A%22Tests%22)"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/jupyterlab-server/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.668654+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jupyterlab-server/json",
+    "raw_sha256": "e0a4410cfbb5ce1c7f04dfe4d833765d988700707c75f113d176e1754ad56499",
+    "raw_bytes": 191172
+  }
+}

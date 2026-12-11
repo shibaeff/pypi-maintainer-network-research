@@ -1,0 +1,20 @@
+{
+  "name": "pymupdf-layout",
+  "version": "2.2",
+  "summary": "",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [
+    "This is an empty package that is required by pymupdf-2.x, in order to avoid",
+    "a pip bug that can result in a broken installation when upgrading from"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/pymupdf-layout/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.031570+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/pymupdf-layout/json",
+    "raw_sha256": "16e5cd6f3bec10d568c66212966427817de951aa66640da8dda18ff5094e2361",
+    "raw_bytes": 35079
+  }
+}

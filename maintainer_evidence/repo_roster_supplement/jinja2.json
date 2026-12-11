@@ -1,0 +1,22 @@
+{
+  "package": "jinja2",
+  "retrieved_at": "2026-12-09T11:05:25.071304+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 1,
+      "distinct_named_entries": 1,
+      "names": [
+        "Pallets"
+      ],
+      "source_sha256": "b62064bf51527e22712e9b307c6948ce7261ef9cca65d7d7e5c0e0996630dcb3",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "pallets/jinja"
+  ]
+}

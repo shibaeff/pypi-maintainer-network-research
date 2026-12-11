@@ -1,0 +1,24 @@
+{
+  "name": "blinker",
+  "version": "1.9.0",
+  "summary": "Fast, simple object-to-object and broadcast signaling",
+  "project_urls": {
+    "Chat": "https://discord.gg/pallets",
+    "Documentation": "https://blinker.readthedocs.io",
+    "Source": "https://github.com/pallets-eco/blinker/"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "> source organization that maintains Flask; Pallets-Eco enables community",
+    "> maintenance of related projects. If you are interested in helping maintain"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/blinker/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.891888+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/blinker/json",
+    "raw_sha256": "62983e48a3c28402a76bcf7c881a6587a0d3c57a09bbd0a175f3de8162e3cc08",
+    "raw_bytes": 24207
+  }
+}

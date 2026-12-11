@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cusparse-cu12",
+  "version": "12.5.10.65",
+  "summary": "CUSPARSE native runtime libraries",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "CUSPARSE native runtime libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cusparse-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.234108+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparse-cu12/json",
+    "raw_sha256": "9d522762b88a4c2f7eb73cdd138537755effbd7a3d4d1f1778cfd2eb81266914",
+    "raw_bytes": 53381
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

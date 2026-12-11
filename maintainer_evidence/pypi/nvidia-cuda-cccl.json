@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cuda-cccl",
+  "version": "13.3.5.0.6",
+  "summary": "CUDA CCCL",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "CUDA C++ Core Compute Libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cccl/json",
+    "retrieval_timestamp": "2026-12-09T11:04:32.305746+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cccl/json",
+    "raw_sha256": "616b2f09fdcb067bb78fdeb1295c56db5701709b3e8bd120b31f92edafbbfb16",
+    "raw_bytes": 45627
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

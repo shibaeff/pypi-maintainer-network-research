@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cuda-cupti-cu12",
+  "status": 200,
+  "title": "nvidia-cuda-cupti-cu12 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cuda-cupti-cu12/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "afddac2cf825dda6f85d1b7f0793b730d7203f464ad01046155745485833ee4f",
+  "retrieved_at": "2026-12-09T11:06:54.684Z"
+}

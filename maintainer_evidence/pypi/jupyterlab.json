@@ -1,0 +1,31 @@
+{
+  "name": "jupyterlab",
+  "version": "4.6.7",
+  "summary": "JupyterLab computational environment",
+  "project_urls": {
+    "Changelog": "https://jupyterlab.readthedocs.io/en/stable/getting_started/changelog.html",
+    "Documentation": "https://jupyterlab.readthedocs.io",
+    "Homepage": "https://jupyter.org",
+    "Issues": "https://github.com/jupyterlab/jupyterlab/issues/new/choose",
+    "Pypi": "https://pypi.org/project/jupyterlab",
+    "Source": "https://github.com/jupyterlab/jupyterlab",
+    "Zulip": "https://jupyter.zulipchat.com/#narrow/channel/469762-jupyterlab"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "### Prerequisites and Supported Browsers",
+    "JupyterLab uses a shared copyright model that enables all contributors to maintain the",
+    "The team of maintainers includes:",
+    "<summary>Archival list of maintainers</summary>",
+    "Prior to transition to the new governance model with the JupyterLab and then Frontends council, these people contributed to and maintained JupyterLab:"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/jupyterlab/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.428827+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jupyterlab/json",
+    "raw_sha256": "ee36b324a1e9a68a1520996c033967832da925a5329816a436ea79e900484280",
+    "raw_bytes": 972856
+  }
+}

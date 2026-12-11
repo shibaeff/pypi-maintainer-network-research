@@ -1,0 +1,16 @@
+{
+  "package": "posthog",
+  "status": 200,
+  "title": "posthog \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/posthog/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/PostHog/",
+      "label": "PostHog"
+    }
+  ],
+  "source_sha256": "c675e96bdde09456e9eafcf7a41baa5aa640e69f7a320d6a3cce50e761150150",
+  "retrieved_at": "2026-12-09T11:06:50.024Z"
+}

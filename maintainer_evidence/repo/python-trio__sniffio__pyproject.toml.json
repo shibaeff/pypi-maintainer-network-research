@@ -1,0 +1,14 @@
+{
+  "repository": "python-trio/sniffio",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/python-trio/sniffio/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:42.407918+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/python-trio/sniffio/HEAD/pyproject.toml",
+    "raw_sha256": "53fd883fb02efedb39e06d56ac9a4ac588eb20cb5955e990b28aa6f4a40e3c69",
+    "raw_bytes": 1738
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

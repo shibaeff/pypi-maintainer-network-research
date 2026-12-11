@@ -1,0 +1,31 @@
+{
+  "name": "maxminddb",
+  "version": "3.3.0",
+  "summary": "Reader for the MaxMind DB format",
+  "project_urls": {
+    "Documentation": "https://maxminddb.readthedocs.io/en/latest/",
+    "Homepage": "https://www.maxmind.com/en/home",
+    "Issue Tracker": "https://github.com/maxmind/MaxMind-DB-Reader-python/issues",
+    "Source Code": "https://github.com/maxmind/MaxMind-DB-Reader-python"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "MaxMind DB Python Module",
+    "This is a Python module for reading MaxMind DB files. The module includes both",
+    "MaxMind DB is a binary file format that stores data indexed by IP address",
+    "To install ``maxminddb``, type:",
+    "$ pip install maxminddb",
+    "To use this module, you must first download or create a MaxMind DB file. We",
+    "<https://dev.maxmind.com/geoip/geolocate-an-ip/databases/?lang=en>`_. These",
+    "second argument. The modes are available from ``maxminddb.Mode``. Valid modes are:"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/maxminddb/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.758752+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/maxminddb/json",
+    "raw_sha256": "196831a003d5aeb534ff64b07366e1a7d9d576f0db544a1d78972fa2f8ff40a3",
+    "raw_bytes": 1051245
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "package": "exceptiongroup",
+  "retrieved_at": "2026-12-09T11:05:25.727512+00:00",
+  "declared_rosters": [],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "agronholm/exceptiongroup"
+  ]
+}

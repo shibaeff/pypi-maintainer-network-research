@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/nvidia-curand-cu12/",
+  "title": "nvidia-curand-cu12 \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:28.979Z",
+  "source_sha256": "24ac44e3d5aa0031f124efa2842f2d0a765701b8b26aaeb830d5639a1b3d5999",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "nvidia-curand-cu12",
+  "status": 200
+}

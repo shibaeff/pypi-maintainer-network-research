@@ -1,0 +1,28 @@
+{
+  "name": "poetry",
+  "version": "2.5.3",
+  "summary": "Python dependency management and packaging made easy.",
+  "project_urls": {
+    "Changelog": "https://python-poetry.org/history/",
+    "Documentation": "https://python-poetry.org/docs",
+    "Homepage": "https://python-poetry.org/",
+    "Repository": "https://github.com/python-poetry/poetry"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "# Dependency groups are supported for organizing your dependencies",
+    "Poetry supports multiple installation methods, including a simple script found at [install.python-poetry.org]. For full",
+    "[Documentation] for the current version of Poetry (as well as the development branch and recently out of support",
+    "## Supporters",
+    "Thanks to [JetBrains](https://www.jetbrains.com) for supporting us with licenses for their tools."
+  ],
+  "declared_maintainer_name": "Arun Babu Neelicattu",
+  "source": {
+    "url": "https://pypi.org/pypi/poetry/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.904937+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/poetry/json",
+    "raw_sha256": "a458a3a195436f687c3fa1f10362fcf684db994e5a6cd08ab7558ed383a59b13",
+    "raw_bytes": 316956
+  }
+}

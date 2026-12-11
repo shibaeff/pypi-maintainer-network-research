@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cufile",
+  "status": 200,
+  "title": "nvidia-cufile \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cufile/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "a5fb2c65b41a078b46ea124545fca04f7b14b712d8319a002a4554e894f1d836",
+  "retrieved_at": "2026-12-09T11:06:52.950Z"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "logfire-api",
+  "version": "6.2.0",
+  "summary": "Shim for the Logfire SDK which does nothing unless Logfire is installed",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [
+    "This package is designed to be used by packages that want to provide opt-in integration with [Logfire](https://github.com/pydantic/logfire)."
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/logfire-api/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.821361+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/logfire-api/json",
+    "raw_sha256": "16874c5b7c87a933c1c3de22af6bb4cacb2ade8d2828ab53c3487e9025ce43e8",
+    "raw_bytes": 254901
+  }
+}

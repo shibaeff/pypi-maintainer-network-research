@@ -1,0 +1,21 @@
+{
+  "source_records": 67,
+  "labels": {
+    "all": {
+      "organised_or_larger": 173,
+      "single_account": 450,
+      "small_team": 436
+    },
+    "core": {
+      "organised_or_larger": 162,
+      "single_account": 418,
+      "small_team": 420
+    }
+  },
+  "centrality_tests": 24,
+  "mixing_tests": 16,
+  "failure_rows": 480,
+  "group_rows": 30,
+  "labels_complete": true,
+  "source_graph_sha256": "26cea0bb08a72e4cca08e8835d558cf059b68712121f4639f849f0c62aa6df02"
+}

@@ -1,0 +1,16 @@
+{
+  "package": "poetry-core",
+  "status": 200,
+  "title": "poetry-core \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/poetry-core/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/poetry/",
+      "label": "Poetry"
+    }
+  ],
+  "source_sha256": "c252fcba6aaf1e460c9ac2a477c26973e7f7b801a4c4eafa0b1b165607812da7",
+  "retrieved_at": "2026-12-09T11:06:49.608Z"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-cudnn-cu13",
+  "version": "9.29.0.40",
+  "summary": "NVIDIA cuDNN runtime libraries",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cudnn-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.124942+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cudnn-cu13/json",
+    "raw_sha256": "2bbb50a12ae8caff432f7762dad78a2dc4daa165462e8c1a14b82908ea12692d",
+    "raw_bytes": 105573
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

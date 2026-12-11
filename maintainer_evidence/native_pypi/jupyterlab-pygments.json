@@ -1,0 +1,16 @@
+{
+  "package": "jupyterlab-pygments",
+  "status": 200,
+  "title": "jupyterlab-pygments \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/jupyterlab-pygments/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/jupyter/",
+      "label": "Project Jupyter"
+    }
+  ],
+  "source_sha256": "d976918d387e7209236c58a936ce3c02576c2423c69e827ee243ce5984a1c17a",
+  "retrieved_at": "2026-12-09T11:06:49.733Z"
+}

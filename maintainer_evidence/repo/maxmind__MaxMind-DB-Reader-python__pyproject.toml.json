@@ -1,0 +1,14 @@
+{
+  "repository": "maxmind/MaxMind-DB-Reader-python",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/maxmind/MaxMind-DB-Reader-python/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:34.624865+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/maxmind/MaxMind-DB-Reader-python/HEAD/pyproject.toml",
+    "raw_sha256": "25a3ad11d0b27bcd8a18fc46177efb8923b5294e5cda5249b12d70f4b0f406c7",
+    "raw_bytes": 3739
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

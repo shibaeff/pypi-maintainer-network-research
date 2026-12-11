@@ -1,0 +1,22 @@
+{
+  "package": "markupsafe",
+  "retrieved_at": "2026-12-09T11:05:24.848966+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 1,
+      "distinct_named_entries": 1,
+      "names": [
+        "Pallets"
+      ],
+      "source_sha256": "d6b94472e74f46bf0e6bb6773ebf27b23d4ca9f6204671a6b5e4095cbc196948",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "pallets/markupsafe"
+  ]
+}

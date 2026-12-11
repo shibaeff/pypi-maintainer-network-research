@@ -1,0 +1,28 @@
+{
+  "name": "croniter",
+  "version": "7.0.0",
+  "summary": "croniter provides iteration for datetime object with cron like format",
+  "project_urls": {
+    "Homepage": "https://github.com/pallets-eco/croniter"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "source organization that maintains Flask; Pallets-Eco enables community",
+    "maintenance of Flask extensions. If you are interested in helping maintain",
+    "Supported added for ``get_prev`` method. (>= 0.2.0)::",
+    "The ``W`` character is supported in the day-of-month field to specify the nearest weekday",
+    "Croniter also support year field.",
+    "Support for start_time shifts",
+    "croniter supports Jenkins-style hashed expressions, using the \"H\" definition keyword and the required hash_id keyword argument.",
+    "Random \"R\" definition keywords are supported, and remain consistent only within their croniter() instance."
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/croniter/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.246328+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/croniter/json",
+    "raw_sha256": "cfdb6a05e1b14a5a8c351f7415f43b0ed657f1e9949fa5b82e0100b28992f0d7",
+    "raw_bytes": 171676
+  }
+}

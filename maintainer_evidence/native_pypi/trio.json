@@ -1,0 +1,16 @@
+{
+  "package": "trio",
+  "status": 200,
+  "title": "trio \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/trio/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/trio/",
+      "label": "The Trio Collective"
+    }
+  ],
+  "source_sha256": "362b50eef468efcdf3a6e7c215d757ebf7637e825cefd4a7c9527a8b7f5d9269",
+  "retrieved_at": "2026-12-09T11:06:50.436Z"
+}

@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cufft",
+  "status": 200,
+  "title": "nvidia-cufft \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cufft/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "d6b33b9e19b55673d80a0427c24625908d73568b07ac51649ae83c6e8216a4bb",
+  "retrieved_at": "2026-12-09T11:06:52.309Z"
+}

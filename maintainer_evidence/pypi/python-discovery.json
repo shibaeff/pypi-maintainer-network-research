@@ -1,0 +1,25 @@
+{
+  "name": "python-discovery",
+  "version": "1.9.11",
+  "summary": "Python interpreter discovery",
+  "project_urls": {
+    "Changelog": "https://github.com/tox-dev/python-discovery/blob/main/docs/changelog.rst",
+    "Documentation": "https://python-discovery.readthedocs.io",
+    "Homepage": "https://github.com/tox-dev/python-discovery",
+    "Source": "https://github.com/tox-dev/python-discovery",
+    "Tracker": "https://github.com/tox-dev/python-discovery/issues"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "[![Supported Python versions](https://img.shields.io/pypi/pyversions/python-discovery.svg)](https://pypi.org/project/python-discovery/)"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/python-discovery/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.712678+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/python-discovery/json",
+    "raw_sha256": "c2756201040a077ca2160edac7ceccf9947b845053d100801d3dc7ccd9489fa9",
+    "raw_bytes": 70715
+  }
+}

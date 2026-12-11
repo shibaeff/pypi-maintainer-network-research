@@ -1,0 +1,16 @@
+{
+  "package": "opentelemetry-instrumentation-threading",
+  "status": 200,
+  "title": "opentelemetry-instrumentation-threading \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/opentelemetry-instrumentation-threading/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/opentelemetry/",
+      "label": "OpenTelemetry"
+    }
+  ],
+  "source_sha256": "e57ff6388259480c27cce7bd3d5386b7760ac306bcc71ec7319968fb29759856",
+  "retrieved_at": "2026-12-09T11:06:50.302Z"
+}

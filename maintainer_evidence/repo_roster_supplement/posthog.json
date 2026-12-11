@@ -1,0 +1,22 @@
+{
+  "package": "posthog",
+  "retrieved_at": "2026-12-09T11:05:27.034946+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 2,
+      "distinct_named_entries": 1,
+      "names": [
+        "PostHog"
+      ],
+      "source_sha256": "a2a7302813c3675ab0e898b0af194c792c9ff1f0e11788d2534726188410c85b",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "posthog/posthog-python"
+  ]
+}

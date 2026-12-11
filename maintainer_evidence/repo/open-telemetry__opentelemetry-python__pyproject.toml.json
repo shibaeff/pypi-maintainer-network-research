@@ -1,0 +1,14 @@
+{
+  "repository": "open-telemetry/opentelemetry-python",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:35.660872+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python/HEAD/pyproject.toml",
+    "raw_sha256": "bf5ad61da359be1b61a14beb921c85b5c62eb60561256b3b1fb9e9a4f097805e",
+    "raw_bytes": 9335
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

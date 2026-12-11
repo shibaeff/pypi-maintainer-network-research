@@ -1,0 +1,18 @@
+{
+  "repository": "pallets/werkzeug",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pallets/werkzeug/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:39.196505+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/werkzeug/HEAD/pyproject.toml",
+    "raw_sha256": "034eea464e7de4832889cd6268030f576097ad969387b988a40fe9a0be17c56d",
+    "raw_bytes": 5409
+  },
+  "explicit_project_maintainers": [
+    "Pallets"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Pallets\"]"
+  ]
+}

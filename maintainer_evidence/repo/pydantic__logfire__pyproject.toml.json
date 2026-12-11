@@ -1,0 +1,14 @@
+{
+  "repository": "pydantic/logfire",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pydantic/logfire/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:40.552562+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pydantic/logfire/HEAD/pyproject.toml",
+    "raw_sha256": "78eed1645498b591e3de36e007a37b3261210f5dc78448affcb9a7b6b77f138d",
+    "raw_bytes": 14832
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

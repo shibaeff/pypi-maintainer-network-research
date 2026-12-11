@@ -1,0 +1,16 @@
+{
+  "package": "tox",
+  "status": 200,
+  "title": "tox \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/tox/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/tox/",
+      "label": "tox"
+    }
+  ],
+  "source_sha256": "d6a7671306068ddb27ae3672bc1be50f3c39353eee58a2fd371ea3bc23b043e4",
+  "retrieved_at": "2026-12-09T11:06:54.296Z"
+}

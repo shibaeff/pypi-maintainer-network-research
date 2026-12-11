@@ -1,0 +1,18 @@
+{
+  "package": "attrs",
+  "retrieved_at": "2026-12-09T11:05:24.848715+00:00",
+  "declared_rosters": [],
+  "errors": [
+    {
+      "url": "https://raw.githubusercontent.com/sponsors/hynek/HEAD/pyproject.toml",
+      "type": "HTTPError",
+      "message": "HTTP Error 404: Not Found"
+    }
+  ],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "sponsors/hynek",
+    "python-attrs/attrs",
+    "readme/featured"
+  ]
+}

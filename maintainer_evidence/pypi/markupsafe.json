@@ -1,0 +1,26 @@
+{
+  "name": "MarkupSafe",
+  "version": "3.0.4",
+  "summary": "Safely add untrusted strings to HTML/XML markup.",
+  "project_urls": {
+    "Changes": "https://markupsafe.palletsprojects.com/page/changes/",
+    "Chat": "https://discord.gg/pallets",
+    "Documentation": "https://markupsafe.palletsprojects.com/",
+    "Donate": "https://palletsprojects.com/donate",
+    "Source": "https://github.com/pallets/markupsafe/"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "The Pallets organization develops and supports MarkupSafe and other",
+    "users, and allow the maintainers to devote more time to the projects,"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/markupsafe/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.579559+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/markupsafe/json",
+    "raw_sha256": "b3050a5783f4d6141ad0815e5316a21a14c9906afdec919cc0623b2e2f02ca77",
+    "raw_bytes": 1019822
+  }
+}

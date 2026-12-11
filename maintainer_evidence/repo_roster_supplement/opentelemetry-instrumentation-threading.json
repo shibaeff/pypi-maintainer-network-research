@@ -1,0 +1,10 @@
+{
+  "package": "opentelemetry-instrumentation-threading",
+  "retrieved_at": "2026-12-09T11:05:27.404901+00:00",
+  "declared_rosters": [],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "open-telemetry/opentelemetry-python-contrib"
+  ]
+}

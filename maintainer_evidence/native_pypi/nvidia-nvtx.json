@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/nvidia-nvtx/",
+  "title": "nvidia-nvtx \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:48.013Z",
+  "source_sha256": "3ad0a0b576722bce8c87c1dcd9c49b4fda288bdd207ae348cb1296ef4c2d0b4d",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "nvidia-nvtx",
+  "status": 200
+}

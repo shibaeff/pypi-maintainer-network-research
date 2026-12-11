@@ -1,0 +1,27 @@
+{
+  "name": "typing-inspection",
+  "version": "0.4.5",
+  "summary": "Runtime typing introspection tools",
+  "project_urls": {
+    "Changelog": "https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md",
+    "Documentation": "https://pydantic.github.io/typing-inspection/dev/",
+    "Homepage": "https://github.com/pydantic/typing-inspection",
+    "Source": "https://github.com/pydantic/typing-inspection"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "[![CI](https://img.shields.io/github/actions/workflow/status/pydantic/typing-inspection/ci.yml?branch=main&logo=github&label=CI)](https://github.com/pydantic/typing-inspection/actions?query=event%3Apush+branch%3Amain+workflow%3ACI)",
+    "[![Coverage](https://coverage-badge.samuelcolvin.workers.dev/pydantic/typing-inspection.svg)](https://coverage-badge.samuelcolvin.workers.dev/redirect/pydantic/typing-inspection)",
+    "[![Versions](https://img.shields.io/pypi/pyversions/typing-inspection.svg)](https://github.com/pydantic/typing-inspection)",
+    "[![License](https://img.shields.io/github/license/pydantic/typing-inspection.svg)](https://github.com/pydantic/typing-inspection/blob/main/LICENSE)"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/typing-inspection/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.578090+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/typing-inspection/json",
+    "raw_sha256": "2f0ccd72debc44bcf425de1ae36426eb9cf1c2f36f83de99fb68f713b7da3192",
+    "raw_bytes": 21970
+  }
+}

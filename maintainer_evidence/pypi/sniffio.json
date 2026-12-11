@@ -1,0 +1,25 @@
+{
+  "name": "sniffio",
+  "version": "1.3.1",
+  "summary": "Sniff out which async library your code is running under",
+  "project_urls": {
+    "Changelog": "https://sniffio.readthedocs.io/en/latest/history.html",
+    "Documentation": "https://sniffio.readthedocs.io/",
+    "Homepage": "https://github.com/python-trio/sniffio"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "You're writing a library. You've decided to be ambitious, and support",
+    "This library is maintained by the Trio project, as a service to the",
+    "For more details, including how to add support to new async libraries,"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/sniffio/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.149567+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/sniffio/json",
+    "raw_sha256": "e9af8ee27171c4cbf1086c7fef5119e266a219b0cac54fee61609de1eab103d9",
+    "raw_bytes": 14337
+  }
+}

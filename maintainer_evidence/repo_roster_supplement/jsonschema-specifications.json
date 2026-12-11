@@ -1,0 +1,17 @@
+{
+  "package": "jsonschema-specifications",
+  "retrieved_at": "2026-12-09T11:05:25.350524+00:00",
+  "declared_rosters": [],
+  "errors": [
+    {
+      "url": "https://raw.githubusercontent.com/sponsors/Julian/HEAD/pyproject.toml",
+      "type": "HTTPError",
+      "message": "HTTP Error 404: Not Found"
+    }
+  ],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "sponsors/Julian",
+    "python-jsonschema/jsonschema-specifications"
+  ]
+}

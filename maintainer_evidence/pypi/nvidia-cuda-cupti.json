@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-cuda-cupti",
+  "version": "13.5.76",
+  "summary": "NVIDIA profiling tools runtime library",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cupti/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.351708+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cupti/json",
+    "raw_sha256": "65f46e4fafb3d83bc97834ec694e5a2b76c7e028cb74bdab42e35c6f1a1a6f2d",
+    "raw_bytes": 48428
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

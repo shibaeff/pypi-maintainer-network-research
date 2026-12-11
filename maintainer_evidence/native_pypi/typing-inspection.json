@@ -1,0 +1,16 @@
+{
+  "package": "typing-inspection",
+  "status": 200,
+  "title": "typing-inspection \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/typing-inspection/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pydantic/",
+      "label": "Pydantic"
+    }
+  ],
+  "source_sha256": "595952ddef9bf5ea89e5ac9575191013f6a24e889f34fb597446d79f5db711ff",
+  "retrieved_at": "2026-12-09T11:06:47.519Z"
+}

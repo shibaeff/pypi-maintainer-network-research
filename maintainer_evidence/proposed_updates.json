@@ -1,0 +1,302 @@
+{
+  "nvidia-nccl-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://developer.nvidia.com/nccl"
+    ],
+    "as_of": "2026-12-09T11:04:28.965991+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-nccl-cu13": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://developer.nvidia.com/nccl"
+    ],
+    "as_of": "2026-12-09T11:04:29.031360+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cudnn-cu13": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/deeplearning/cudnn/installation/latest/linux.html"
+    ],
+    "as_of": "2026-12-09T11:04:29.124942+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cublas": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:29.410819+00:00",
+    "historical_snapshot_update": false
+  },
+  "cuda-toolkit": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:29.468012+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-nvjitlink": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:29.421349+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cuda-nvrtc": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:29.835847+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cufft": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:29.861674+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cusolver": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:29.936251+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cusparse": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:30.259334+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cuda-runtime": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:30.308571+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cuda-cupti": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:30.351708+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-nvtx": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:30.642905+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-curand": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:30.697607+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cudnn-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/deeplearning/cudnn/installation/latest/linux.html"
+    ],
+    "as_of": "2026-12-09T11:04:30.824370+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cublas-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.076314+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cuda-nvrtc-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.143985+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cufft-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.240195+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cusparse-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.234108+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cusolver-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.419942+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-nvjitlink-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.520766+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cuda-runtime-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.548398+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-curand-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.859328+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cuda-cupti-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.904035+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-nvtx-cu12": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:31.946506+00:00",
+    "historical_snapshot_update": false
+  },
+  "nvidia-cuda-cccl": {
+    "corporate_backing": true,
+    "corporate_entity": "NVIDIA",
+    "proposed_operational_group": "organized",
+    "basis": "positive_corporate_backing",
+    "source_urls": [
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+      "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html"
+    ],
+    "as_of": "2026-12-09T11:04:32.305746+00:00",
+    "historical_snapshot_update": false
+  }
+}

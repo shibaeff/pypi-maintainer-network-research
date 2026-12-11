@@ -1,0 +1,22 @@
+{
+  "repository": "msgspec/msgspec",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:35.206210+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/pyproject.toml",
+    "raw_sha256": "e506a37d9cbc7783566a4ebf6450b29738955c4dac45e5ab68319c0af6034779",
+    "raw_bytes": 4124
+  },
+  "explicit_project_maintainers": [
+    "The msgspec community",
+    "Ofek Lev",
+    "Nikita Sobolev",
+    "Janek Nouvertné",
+    "Tseluiko Aleksandr"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"The msgspec community\", \"Ofek Lev\", \"Nikita Sobolev\", \"Janek Nouvertn\\u00e9\", \"Tseluiko Aleksandr\"]"
+  ]
+}

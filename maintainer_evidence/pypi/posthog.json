@@ -1,0 +1,29 @@
+{
+  "name": "posthog",
+  "version": "8.15.2",
+  "summary": "Integrate PostHog into any python application.",
+  "project_urls": {
+    "Homepage": "https://github.com/posthog/posthog-python",
+    "Repository": "https://github.com/posthog/posthog-python"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "# PostHog Python",
+    "<img alt=\"posthoglogo\" src=\"https://user-images.githubusercontent.com/65415371/205059737-c8a4f836-4889-4654-902e-f302b187b6a0.png\">",
+    "<a href=\"https://pypi.org/project/posthog/\"><img alt=\"pypi installs\" src=\"https://img.shields.io/pypi/v/posthog\"/></a>",
+    "<img alt=\"GitHub contributors\" src=\"https://img.shields.io/github/contributors/posthog/posthog-python\">",
+    "<img alt=\"GitHub commit activity\" src=\"https://img.shields.io/github/commit-activity/m/posthog/posthog-python\"/>",
+    "<img alt=\"GitHub closed issues\" src=\"https://img.shields.io/github/issues-closed/posthog/posthog-python\"/>",
+    "Please see the main [PostHog docs](https://posthog.com/docs).",
+    "## Python Version Support"
+  ],
+  "declared_maintainer_name": "PostHog",
+  "source": {
+    "url": "https://pypi.org/pypi/posthog/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.887348+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/posthog/json",
+    "raw_sha256": "13db8027a1b33829bad37d202f5d4435e73d8d7b3fe12746099f70dbc0dcec78",
+    "raw_bytes": 672992
+  }
+}

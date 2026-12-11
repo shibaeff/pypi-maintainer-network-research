@@ -1,0 +1,23 @@
+{
+  "name": "opentelemetry-instrumentation-threading",
+  "version": "0.67b1",
+  "summary": "Thread context propagation support for OpenTelemetry",
+  "project_urls": {
+    "Homepage": "https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-threading",
+    "Repository": "https://github.com/open-telemetry/opentelemetry-python-contrib"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "OpenTelemetry threading Instrumentation",
+    "======================================="
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/opentelemetry-instrumentation-threading/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.201671+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/opentelemetry-instrumentation-threading/json",
+    "raw_sha256": "dcc4846fb711e445e4a078be01faac5715de0cb05ea5860ed29961119bc1c834",
+    "raw_bytes": 62731
+  }
+}

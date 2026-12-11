@@ -1,0 +1,29 @@
+{
+  "package": "python-discovery",
+  "retrieved_at": "2026-12-09T11:05:26.071142+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 1,
+      "distinct_named_entries": 1,
+      "names": [
+        "Bern\u00e1t G\u00e1bor"
+      ],
+      "source_sha256": "e82c2be5ee8ccf3f78e1bc834c975af1d4dc94e49f41809c20cf3fa3ff394745",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://raw.githubusercontent.com/pyenv/pyenv/HEAD/pyproject.toml",
+      "type": "HTTPError",
+      "message": "HTTP Error 404: Not Found"
+    }
+  ],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "tox-dev/python-discovery",
+    "pyenv/pyenv"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-curand-cu12",
+  "version": "10.3.10.19",
+  "summary": "CURAND native runtime libraries",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "CURAND native runtime libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-curand-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.859328+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-curand-cu12/json",
+    "raw_sha256": "a5df3fb5527da31278e3e4ec2bca27981cf7abc28ebb5eec3965e07933816fc1",
+    "raw_bytes": 51699
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

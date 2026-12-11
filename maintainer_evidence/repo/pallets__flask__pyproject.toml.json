@@ -1,0 +1,18 @@
+{
+  "repository": "pallets/flask",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pallets/flask/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:37.690101+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/flask/HEAD/pyproject.toml",
+    "raw_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+    "raw_bytes": 6424
+  },
+  "explicit_project_maintainers": [
+    "Pallets"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Pallets\"]"
+  ]
+}

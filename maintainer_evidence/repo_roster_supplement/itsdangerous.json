@@ -1,0 +1,22 @@
+{
+  "package": "itsdangerous",
+  "retrieved_at": "2026-12-09T11:05:25.874713+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/pallets/itsdangerous/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 1,
+      "distinct_named_entries": 1,
+      "names": [
+        "Pallets"
+      ],
+      "source_sha256": "201c20759a79bd30b8fcb38ce5539ed1dc28ff2b39d4f9742a6a54d696033a79",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "pallets/itsdangerous"
+  ]
+}

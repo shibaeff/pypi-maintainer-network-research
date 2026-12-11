@@ -1,0 +1,16 @@
+{
+  "package": "genai-prices",
+  "status": 200,
+  "title": "genai-prices \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/genai-prices/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pydantic/",
+      "label": "Pydantic"
+    }
+  ],
+  "source_sha256": "4aca0d0a45ee86c08dd2e1c7ef0353937bae285a6a1f835386f6cca30f96b751",
+  "retrieved_at": "2026-12-09T11:06:50.743Z"
+}

@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/CacheControl/",
+  "title": "CacheControl \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/psf/",
+      "label": "Python Software Foundation"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:30.406Z",
+  "source_sha256": "076562fb23e9bd813b0c7ffdf24b2ed8234edc4282550706656963627fc08a50",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "cachecontrol",
+  "status": 200
+}

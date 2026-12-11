@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-nccl-cu12",
+  "status": 200,
+  "title": "nvidia-nccl-cu12 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-nccl-cu12/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "800d95b9b39e046ee7344b92eb61bf21c5844294a1089f71f0ee025174812038",
+  "retrieved_at": "2026-12-09T11:06:51.117Z"
+}

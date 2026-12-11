@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-cudnn-cu13",
+  "status": 200,
+  "title": "nvidia-cudnn-cu13 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-cudnn-cu13/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "02b3dd7873ce73ae94085716e31579f5b2e655771323d29b86d085c3160a2fbb",
+  "retrieved_at": "2026-12-09T11:06:51.476Z"
+}

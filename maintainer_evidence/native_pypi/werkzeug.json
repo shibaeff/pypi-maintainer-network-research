@@ -1,0 +1,16 @@
+{
+  "package": "werkzeug",
+  "status": 200,
+  "title": "Werkzeug \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/Werkzeug/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pallets/",
+      "label": "Pallets Projects"
+    }
+  ],
+  "source_sha256": "6b0d6c1bba69ecf422cdf29c847f59ff67f7ea7d831ea0179bf2dfaf4c3588cd",
+  "retrieved_at": "2026-12-09T11:06:48.536Z"
+}

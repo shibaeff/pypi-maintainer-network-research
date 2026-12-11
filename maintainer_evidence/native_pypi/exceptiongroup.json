@@ -1,0 +1,16 @@
+{
+  "package": "exceptiongroup",
+  "status": 200,
+  "title": "exceptiongroup \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/exceptiongroup/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/trio/",
+      "label": "The Trio Collective"
+    }
+  ],
+  "source_sha256": "c306322dd0157b19dde117c6be964fc4b94b6aee5df76b0345890ce552799500",
+  "retrieved_at": "2026-12-09T11:06:48.699Z"
+}

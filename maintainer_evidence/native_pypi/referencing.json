@@ -1,0 +1,16 @@
+{
+  "package": "referencing",
+  "status": 200,
+  "title": "referencing \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/referencing/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/jsonschema/",
+      "label": "JSON Schema"
+    }
+  ],
+  "source_sha256": "9c3edc259013a06e9909f5c17cf8c4345a6594c5ea7ba64851769f071b8e386e",
+  "retrieved_at": "2026-12-09T11:06:48.141Z"
+}

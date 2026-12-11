@@ -1,0 +1,16 @@
+{
+  "package": "python-discovery",
+  "status": 200,
+  "title": "python-discovery \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/python-discovery/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/tox/",
+      "label": "tox"
+    }
+  ],
+  "source_sha256": "d9a580bbd827a9fe7e92d39e4ad06330718f8f3d6b13412d355508616d1c9739",
+  "retrieved_at": "2026-12-09T11:06:48.909Z"
+}

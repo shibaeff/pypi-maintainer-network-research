@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-cuda-runtime",
+  "version": "13.5.76",
+  "summary": "CUDA Runtime native Libraries",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cuda-runtime/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.308571+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-runtime/json",
+    "raw_sha256": "acd1a2f3bc743069e2341ec8ddd459004f96315b8812fb000df67381a57e48e7",
+    "raw_bytes": 47162
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

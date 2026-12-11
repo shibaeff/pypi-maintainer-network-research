@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/logfire-sdk/",
+  "title": "logfire-sdk \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pydantic/",
+      "label": "Pydantic"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:35.997Z",
+  "source_sha256": "5ec3d0560fce3ec7306c1805c5ddcb1fe6d3ce5a646df9fb4a2494b20c455b27",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "logfire-sdk",
+  "status": 200
+}

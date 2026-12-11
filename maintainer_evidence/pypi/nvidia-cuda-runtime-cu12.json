@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cuda-runtime-cu12",
+  "version": "12.9.79",
+  "summary": "CUDA Runtime native Libraries",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "CUDA Runtime native Libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cuda-runtime-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.548398+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-runtime-cu12/json",
+    "raw_sha256": "30a5209c4794cc63a9cf9fb45e4386d43fd069d03585b90414d47bd12446755e",
+    "raw_bytes": 53392
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

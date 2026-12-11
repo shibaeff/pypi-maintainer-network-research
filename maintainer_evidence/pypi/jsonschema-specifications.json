@@ -1,0 +1,27 @@
+{
+  "name": "jsonschema-specifications",
+  "version": "2025.9.1",
+  "summary": "The JSON Schema meta-schemas and vocabularies, exposed as a Registry",
+  "project_urls": {
+    "Documentation": "https://jsonschema-specifications.readthedocs.io/",
+    "Funding": "https://github.com/sponsors/Julian",
+    "Homepage": "https://github.com/python-jsonschema/jsonschema-specifications",
+    "Issues": "https://github.com/python-jsonschema/jsonschema-specifications/issues/",
+    "Source": "https://github.com/python-jsonschema/jsonschema-specifications",
+    "Tidelift": "https://tidelift.com/subscription/pkg/pypi-jsonschema-specifications?utm_source=pypi-jsonschema-specifications&utm_medium=referral&utm_campaign=pypi-link"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "JSON support files from the `JSON Schema Specifications <https://json-schema.org/specification.html>`_ (metaschemas, vocabularies, etc.), packaged for runtime access from Python as a `referencing-based Schema Registry <https://referencing.readthedocs.io/en/stable/api/#referencing.Registry>`_.",
+    ":alt: Supported Python versions"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/jsonschema-specifications/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.960127+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jsonschema-specifications/json",
+    "raw_sha256": "325493907e2e79ab6279d22ea3526ff2dd615d6f35e1ac4040619d7d89e35019",
+    "raw_bytes": 45472
+  }
+}

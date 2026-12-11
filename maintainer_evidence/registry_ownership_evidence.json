@@ -1,0 +1,1089 @@
+[
+  {
+    "package": "click",
+    "status": 200,
+    "title": "click \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/click/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets/",
+        "label": "Pallets Projects"
+      }
+    ],
+    "source_sha256": "82ab075b1d2f49b3b3b3f58d7781f12b885ebe8eb4752d69496db86a37687497",
+    "retrieved_at": "2026-12-09T11:06:47.498Z"
+  },
+  {
+    "package": "typing-inspection",
+    "status": 200,
+    "title": "typing-inspection \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/typing-inspection/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pydantic/",
+        "label": "Pydantic"
+      }
+    ],
+    "source_sha256": "595952ddef9bf5ea89e5ac9575191013f6a24e889f34fb597446d79f5db711ff",
+    "retrieved_at": "2026-12-09T11:06:47.519Z"
+  },
+  {
+    "package": "attrs",
+    "status": 200,
+    "title": "attrs \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/attrs/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/attrs/",
+        "label": "The attrs Cabal"
+      }
+    ],
+    "source_sha256": "7b0c8360532e1f1586a34257dc71b9d5ebdadcbcda4c7a55bc549b417cfc84e2",
+    "retrieved_at": "2026-12-09T11:06:47.552Z"
+  },
+  {
+    "package": "markupsafe",
+    "status": 200,
+    "title": "MarkupSafe \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/MarkupSafe/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets/",
+        "label": "Pallets Projects"
+      }
+    ],
+    "source_sha256": "ab8ba2333faf0ee4f20251d554136e2d51db12c04b164824322b501cdf1c11a8",
+    "retrieved_at": "2026-12-09T11:06:47.829Z"
+  },
+  {
+    "package": "jinja2",
+    "status": 200,
+    "title": "Jinja2 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/Jinja2/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets/",
+        "label": "Pallets Projects"
+      }
+    ],
+    "source_sha256": "05c04989e71108ed5cc182e140e6a3f755785b22ba7274bdfc3ec0799b3a1348",
+    "retrieved_at": "2026-12-09T11:06:47.872Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/jsonschema/",
+    "title": "jsonschema \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/jsonschema/",
+        "label": "JSON Schema"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:33.155Z",
+    "source_sha256": "846df1dab4360ec800a97694d138a6593cb470d0dbaa31a0bcfab9c7b810841a",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "jsonschema",
+    "status": 200
+  },
+  {
+    "package": "referencing",
+    "status": 200,
+    "title": "referencing \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/referencing/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/jsonschema/",
+        "label": "JSON Schema"
+      }
+    ],
+    "source_sha256": "9c3edc259013a06e9909f5c17cf8c4345a6594c5ea7ba64851769f071b8e386e",
+    "retrieved_at": "2026-12-09T11:06:48.141Z"
+  },
+  {
+    "package": "jsonschema-specifications",
+    "status": 200,
+    "title": "jsonschema-specifications \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/jsonschema-specifications/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/jsonschema/",
+        "label": "JSON Schema"
+      }
+    ],
+    "source_sha256": "6561a183068ed84d61a3518d427aa7512b023074141d032e04170bb1964292d8",
+    "retrieved_at": "2026-12-09T11:06:48.264Z"
+  },
+  {
+    "package": "sniffio",
+    "status": 200,
+    "title": "sniffio \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/sniffio/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/trio/",
+        "label": "The Trio Collective"
+      }
+    ],
+    "source_sha256": "cdb210b230acbfc45a6de2fd0b9c9002efce99a2fb9f97808c0f59e6c3ce2382",
+    "retrieved_at": "2026-12-09T11:06:48.382Z"
+  },
+  {
+    "package": "werkzeug",
+    "status": 200,
+    "title": "Werkzeug \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/Werkzeug/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets/",
+        "label": "Pallets Projects"
+      }
+    ],
+    "source_sha256": "6b0d6c1bba69ecf422cdf29c847f59ff67f7ea7d831ea0179bf2dfaf4c3588cd",
+    "retrieved_at": "2026-12-09T11:06:48.536Z"
+  },
+  {
+    "package": "opentelemetry-exporter-otlp-proto-common",
+    "status": 200,
+    "title": "opentelemetry-exporter-otlp-proto-common \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/opentelemetry/",
+        "label": "OpenTelemetry"
+      }
+    ],
+    "source_sha256": "f3600805d8e77afe06de0fcc414db57cda7fd6adeaa93148449a453132f2355d",
+    "retrieved_at": "2026-12-09T11:06:48.673Z"
+  },
+  {
+    "package": "exceptiongroup",
+    "status": 200,
+    "title": "exceptiongroup \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/exceptiongroup/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/trio/",
+        "label": "The Trio Collective"
+      }
+    ],
+    "source_sha256": "c306322dd0157b19dde117c6be964fc4b94b6aee5df76b0345890ce552799500",
+    "retrieved_at": "2026-12-09T11:06:48.699Z"
+  },
+  {
+    "package": "itsdangerous",
+    "status": 200,
+    "title": "itsdangerous \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/itsdangerous/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets/",
+        "label": "Pallets Projects"
+      }
+    ],
+    "source_sha256": "71c20a9da5d337c4d571086dc177e3769bc63dbc10081635fa94e9281913233a",
+    "retrieved_at": "2026-12-09T11:06:48.822Z"
+  },
+  {
+    "package": "flask",
+    "status": 200,
+    "title": "Flask \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/Flask/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets/",
+        "label": "Pallets Projects"
+      }
+    ],
+    "source_sha256": "ca61e5a84e16de88ccf88d4487e767f9e0e52c8dbf443ebda3f0a7637b2c9607",
+    "retrieved_at": "2026-12-09T11:06:48.881Z"
+  },
+  {
+    "package": "python-discovery",
+    "status": 200,
+    "title": "python-discovery \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/python-discovery/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/tox/",
+        "label": "tox"
+      }
+    ],
+    "source_sha256": "d9a580bbd827a9fe7e92d39e4ad06330718f8f3d6b13412d355508616d1c9739",
+    "retrieved_at": "2026-12-09T11:06:48.909Z"
+  },
+  {
+    "package": "blinker",
+    "status": 200,
+    "title": "blinker \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/blinker/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets-eco/",
+        "label": "Pallets Community Ecosystem"
+      }
+    ],
+    "source_sha256": "329dae78dbf812bff8e02ef6ca049f790eb85e7053ede067573e5b781d4c3f15",
+    "retrieved_at": "2026-12-09T11:06:49.026Z"
+  },
+  {
+    "package": "pymupdf",
+    "status": 200,
+    "title": "pymupdf \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/pymupdf/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/Artifex/",
+        "label": "Artifex"
+      }
+    ],
+    "source_sha256": "2b85fd12f0333098c39d8380df56f90704e22700994952086f78b40068246baf",
+    "retrieved_at": "2026-12-09T11:06:49.058Z"
+  },
+  {
+    "package": "litellm",
+    "status": 200,
+    "title": "litellm \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/litellm/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/LiteLLM/",
+        "label": "LiteLLM"
+      }
+    ],
+    "source_sha256": "74aa928c1aff386a38270a74c6202166b479a26538edc788837d1e4ec7bdc95c",
+    "retrieved_at": "2026-12-09T11:06:49.114Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/CacheControl/",
+    "title": "CacheControl \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/psf/",
+        "label": "Python Software Foundation"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:30.406Z",
+    "source_sha256": "076562fb23e9bd813b0c7ffdf24b2ed8234edc4282550706656963627fc08a50",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "cachecontrol",
+    "status": 200
+  },
+  {
+    "package": "croniter",
+    "status": 200,
+    "title": "croniter \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/croniter/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pallets-eco/",
+        "label": "Pallets Community Ecosystem"
+      }
+    ],
+    "source_sha256": "5ca93bc4c2eba317df044ec454f59a660defb88f56113fe77e925f0d4d5b99ed",
+    "retrieved_at": "2026-12-09T11:06:49.476Z"
+  },
+  {
+    "package": "poetry-core",
+    "status": 200,
+    "title": "poetry-core \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/poetry-core/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/poetry/",
+        "label": "Poetry"
+      }
+    ],
+    "source_sha256": "c252fcba6aaf1e460c9ac2a477c26973e7f7b801a4c4eafa0b1b165607812da7",
+    "retrieved_at": "2026-12-09T11:06:49.608Z"
+  },
+  {
+    "package": "jupyterlab-pygments",
+    "status": 200,
+    "title": "jupyterlab-pygments \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/jupyterlab-pygments/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/jupyter/",
+        "label": "Project Jupyter"
+      }
+    ],
+    "source_sha256": "d976918d387e7209236c58a936ce3c02576c2423c69e827ee243ce5984a1c17a",
+    "retrieved_at": "2026-12-09T11:06:49.733Z"
+  },
+  {
+    "package": "django",
+    "status": 200,
+    "title": "Django \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/Django/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/django/",
+        "label": "Django Software Foundation"
+      }
+    ],
+    "source_sha256": "6e1fc279e2a1d4d27919c1e16f01caf7d41fe366a058f9b50e637a81538535d0",
+    "retrieved_at": "2026-12-09T11:06:49.889Z"
+  },
+  {
+    "package": "posthog",
+    "status": 200,
+    "title": "posthog \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/posthog/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/PostHog/",
+        "label": "PostHog"
+      }
+    ],
+    "source_sha256": "c675e96bdde09456e9eafcf7a41baa5aa640e69f7a320d6a3cce50e761150150",
+    "retrieved_at": "2026-12-09T11:06:50.024Z"
+  },
+  {
+    "package": "poetry",
+    "status": 200,
+    "title": "poetry \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/poetry/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/poetry/",
+        "label": "Poetry"
+      }
+    ],
+    "source_sha256": "01067fb710e01978c3a80985d24b438488ae0be08610e1d1e6d3d2c5a7d0fd9b",
+    "retrieved_at": "2026-12-09T11:06:50.152Z"
+  },
+  {
+    "package": "crashtest",
+    "status": 200,
+    "title": "crashtest \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/crashtest/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/poetry/",
+        "label": "Poetry"
+      }
+    ],
+    "source_sha256": "4b3eb227ac47534aae2e5e573b3a3352d0eda60d8367f983dba6841139072e04",
+    "retrieved_at": "2026-12-09T11:06:50.276Z"
+  },
+  {
+    "package": "opentelemetry-instrumentation-threading",
+    "status": 200,
+    "title": "opentelemetry-instrumentation-threading \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/opentelemetry-instrumentation-threading/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/opentelemetry/",
+        "label": "OpenTelemetry"
+      }
+    ],
+    "source_sha256": "e57ff6388259480c27cce7bd3d5386b7760ac306bcc71ec7319968fb29759856",
+    "retrieved_at": "2026-12-09T11:06:50.302Z"
+  },
+  {
+    "package": "trio",
+    "status": 200,
+    "title": "trio \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/trio/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/trio/",
+        "label": "The Trio Collective"
+      }
+    ],
+    "source_sha256": "362b50eef468efcdf3a6e7c215d757ebf7637e825cefd4a7c9527a8b7f5d9269",
+    "retrieved_at": "2026-12-09T11:06:50.436Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/msgspec/",
+    "title": "msgspec \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/msgspec/",
+        "label": "msgspec"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:42.744Z",
+    "source_sha256": "b845cb3af712a160123c5727c200d15dc1d0b8c48f337cd7015a2735855d9650",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "msgspec",
+    "status": 200
+  },
+  {
+    "package": "jupyterlab",
+    "status": 200,
+    "title": "jupyterlab \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/jupyterlab/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/jupyter/",
+        "label": "Project Jupyter"
+      }
+    ],
+    "source_sha256": "c6166adeb761045d5aa24bda777e607d23a88f403f9edf7a5c40724f099b89b0",
+    "retrieved_at": "2026-12-09T11:06:50.622Z"
+  },
+  {
+    "package": "genai-prices",
+    "status": 200,
+    "title": "genai-prices \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/genai-prices/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pydantic/",
+        "label": "Pydantic"
+      }
+    ],
+    "source_sha256": "4aca0d0a45ee86c08dd2e1c7ef0353937bae285a6a1f835386f6cca30f96b751",
+    "retrieved_at": "2026-12-09T11:06:50.743Z"
+  },
+  {
+    "package": "jupyterlab-server",
+    "status": 200,
+    "title": "jupyterlab-server \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/jupyterlab-server/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/jupyter/",
+        "label": "Project Jupyter"
+      }
+    ],
+    "source_sha256": "4d31db580fe7bc86c0792c8b0ae93de4cf836e8089ed3c6ef5cae2288c0f3e72",
+    "retrieved_at": "2026-12-09T11:06:50.860Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/logfire-api/",
+    "title": "logfire-api \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pydantic/",
+        "label": "Pydantic"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:39.170Z",
+    "source_sha256": "57a8e267ccca3e432408cf0e15471224b50d075312ad620f4c02f7351a3c081c",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "logfire-api",
+    "status": 200
+  },
+  {
+    "package": "nvidia-nccl-cu12",
+    "status": 200,
+    "title": "nvidia-nccl-cu12 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-nccl-cu12/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "800d95b9b39e046ee7344b92eb61bf21c5844294a1089f71f0ee025174812038",
+    "retrieved_at": "2026-12-09T11:06:51.117Z"
+  },
+  {
+    "package": "nvidia-nccl-cu13",
+    "status": 200,
+    "title": "nvidia-nccl-cu13 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-nccl-cu13/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "25fcb26630923eafdc9655fec6c8f640027521cad90323c07e29ffa18c610642",
+    "retrieved_at": "2026-12-09T11:06:51.236Z"
+  },
+  {
+    "package": "pymupdf-layout",
+    "status": 200,
+    "title": "pymupdf-layout \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/pymupdf-layout/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/Artifex/",
+        "label": "Artifex"
+      }
+    ],
+    "source_sha256": "1128fea3105be6dcb4864352f9dcf106774654d8fa0a18fab6f2011d05cee564",
+    "retrieved_at": "2026-12-09T11:06:51.356Z"
+  },
+  {
+    "package": "nvidia-cudnn-cu13",
+    "status": 200,
+    "title": "nvidia-cudnn-cu13 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cudnn-cu13/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "02b3dd7873ce73ae94085716e31579f5b2e655771323d29b86d085c3160a2fbb",
+    "retrieved_at": "2026-12-09T11:06:51.476Z"
+  },
+  {
+    "package": "nvidia-cublas",
+    "status": 200,
+    "title": "nvidia-cublas \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cublas/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "83f5cc83ec51c9b4cdc1ae53a3e17d36a2e84d9d5fa9552fae235a0f292812ea",
+    "retrieved_at": "2026-12-09T11:06:51.594Z"
+  },
+  {
+    "package": "cuda-toolkit",
+    "status": 200,
+    "title": "cuda-toolkit \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/cuda-toolkit/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "c5fcf78d1658ca5aca0879f6e59fd76a83294f292d631c559a02a6f8e3976ed7",
+    "retrieved_at": "2026-12-09T11:06:51.621Z"
+  },
+  {
+    "package": "nvidia-nvjitlink",
+    "status": 200,
+    "title": "nvidia-nvjitlink \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-nvjitlink/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "d6500b32382752a20f496bbfa334f1ba2b580a2ab4372ed81fb1a2e65920770f",
+    "retrieved_at": "2026-12-09T11:06:51.743Z"
+  },
+  {
+    "package": "nvidia-nvshmem-cu13",
+    "status": 200,
+    "title": "nvidia-nvshmem-cu13 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-nvshmem-cu13/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "21bc662543d3003408c1748cf01d8250803734cf6f4a2bc317367bcb58e0ddf5",
+    "retrieved_at": "2026-12-09T11:06:51.873Z"
+  },
+  {
+    "package": "nvidia-cuda-nvrtc",
+    "status": 200,
+    "title": "nvidia-cuda-nvrtc \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cuda-nvrtc/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "6e14582e451d5e96ad9e36b29d4ecc93e28e0da36a1c40bc17315759a1b9c3c7",
+    "retrieved_at": "2026-12-09T11:06:51.997Z"
+  },
+  {
+    "package": "nvidia-cufft",
+    "status": 200,
+    "title": "nvidia-cufft \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cufft/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "d6b33b9e19b55673d80a0427c24625908d73568b07ac51649ae83c6e8216a4bb",
+    "retrieved_at": "2026-12-09T11:06:52.309Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-cusparselt-cu13/",
+    "title": "nvidia-cusparselt-cu13 \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:34.551Z",
+    "source_sha256": "d24498c398af069710496f97735eaced94f88cc982789893112331894870c4b0",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-cusparselt-cu13",
+    "status": 200
+  },
+  {
+    "package": "nvidia-cusolver",
+    "status": 200,
+    "title": "nvidia-cusolver \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cusolver/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "02ce12b693b726b8c29f5c7387fd2f6dbe56667cc26d2a85a1851674d6719516",
+    "retrieved_at": "2026-12-09T11:06:52.558Z"
+  },
+  {
+    "package": "nvidia-cusparse",
+    "status": 200,
+    "title": "nvidia-cusparse \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cusparse/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "f63b778c3483f4bf664ef6bc762a195502d91330d0c91f0a2d1bdfbb0dedd557",
+    "retrieved_at": "2026-12-09T11:06:52.675Z"
+  },
+  {
+    "package": "nvidia-cuda-runtime",
+    "status": 200,
+    "title": "nvidia-cuda-runtime \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cuda-runtime/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "f7fc21b4c8c341152a8a4ebe084c6e70f01cb128579333a44dfb37e8569a6aab",
+    "retrieved_at": "2026-12-09T11:06:52.794Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-cuda-cupti/",
+    "title": "nvidia-cuda-cupti \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:40.571Z",
+    "source_sha256": "0caeeeae5629b982fa5c575063d9d404bb5e3d652adc174bdd5753ed1961dfb6",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-cuda-cupti",
+    "status": 200
+  },
+  {
+    "package": "nvidia-cufile",
+    "status": 200,
+    "title": "nvidia-cufile \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cufile/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "a5fb2c65b41a078b46ea124545fca04f7b14b712d8319a002a4554e894f1d836",
+    "retrieved_at": "2026-12-09T11:06:52.950Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-nvtx/",
+    "title": "nvidia-nvtx \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:48.013Z",
+    "source_sha256": "3ad0a0b576722bce8c87c1dcd9c49b4fda288bdd207ae348cb1296ef4c2d0b4d",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-nvtx",
+    "status": 200
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-curand/",
+    "title": "nvidia-curand \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:44.146Z",
+    "source_sha256": "b2317c78ec7fad705ffe1c8c8498e397d1d739813bc6e18d49e5184f8ed02f2b",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-curand",
+    "status": 200
+  },
+  {
+    "package": "maxminddb",
+    "status": 200,
+    "title": "maxminddb \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/maxminddb/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/maxmind/",
+        "label": "MaxMind, Inc."
+      }
+    ],
+    "source_sha256": "2acee0a5c393ebb2f36e77ed002741188a1a31ade4dcf765e2c6c090c8a3986b",
+    "retrieved_at": "2026-12-09T11:06:53.295Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-cudnn-cu12/",
+    "title": "nvidia-cudnn-cu12 \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:37.301Z",
+    "source_sha256": "adc6411872a2d694d991243d4eaacda0062efd9f36e6f9dea44dc74a0f7de315",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-cudnn-cu12",
+    "status": 200
+  },
+  {
+    "package": "nvidia-cublas-cu12",
+    "status": 200,
+    "title": "nvidia-cublas-cu12 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cublas-cu12/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "371f53b254fb52f46aca50410ea9adc93f32059e57c3486b60cdc112cda8b5c2",
+    "retrieved_at": "2026-12-09T11:06:53.543Z"
+  },
+  {
+    "package": "nvidia-cuda-nvrtc-cu12",
+    "status": 200,
+    "title": "nvidia-cuda-nvrtc-cu12 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cuda-nvrtc-cu12/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "adda39769fd9cf8efae7995943b914a78653d85435ee2307d61c1a3d9e68a05c",
+    "retrieved_at": "2026-12-09T11:06:53.662Z"
+  },
+  {
+    "package": "nvidia-cufft-cu12",
+    "status": 200,
+    "title": "nvidia-cufft-cu12 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cufft-cu12/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "7f3b58f54bdc80c12a6f2df2b737345127b60ed9eec91f25107667f73fe46587",
+    "retrieved_at": "2026-12-09T11:06:53.784Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-cusparse-cu12/",
+    "title": "nvidia-cusparse-cu12 \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:46.846Z",
+    "source_sha256": "ff9649f7292d8f73ec1d81e410f2b68976051b42e77291d80ef74cf3476190b9",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-cusparse-cu12",
+    "status": 200
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-cusolver-cu12/",
+    "title": "nvidia-cusolver-cu12 \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:49.376Z",
+    "source_sha256": "461f8154838c792833458ae24678a700d166ecff22b002b843e0ae60ad1b8023",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-cusolver-cu12",
+    "status": 200
+  },
+  {
+    "package": "nvidia-nvjitlink-cu12",
+    "status": 200,
+    "title": "nvidia-nvjitlink-cu12 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-nvjitlink-cu12/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "78c3815aa6466a9e91fdf8245ebcbb0d232e169f0280500588df998f85a96246",
+    "retrieved_at": "2026-12-09T11:06:54.168Z"
+  },
+  {
+    "package": "tox",
+    "status": 200,
+    "title": "tox \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/tox/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/tox/",
+        "label": "tox"
+      }
+    ],
+    "source_sha256": "d6a7671306068ddb27ae3672bc1be50f3c39353eee58a2fd371ea3bc23b043e4",
+    "retrieved_at": "2026-12-09T11:06:54.296Z"
+  },
+  {
+    "package": "nvidia-cuda-runtime-cu12",
+    "status": 200,
+    "title": "nvidia-cuda-runtime-cu12 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cuda-runtime-cu12/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "4b70598cf45feec3f5b7fd391327f08de76fc99d38a049bd6b99d819530f12b0",
+    "retrieved_at": "2026-12-09T11:06:54.420Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-curand-cu12/",
+    "title": "nvidia-curand-cu12 \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:28.979Z",
+    "source_sha256": "24ac44e3d5aa0031f124efa2842f2d0a765701b8b26aaeb830d5639a1b3d5999",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-curand-cu12",
+    "status": 200
+  },
+  {
+    "package": "nvidia-cuda-cupti-cu12",
+    "status": 200,
+    "title": "nvidia-cuda-cupti-cu12 \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cuda-cupti-cu12/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "afddac2cf825dda6f85d1b7f0793b730d7203f464ad01046155745485833ee4f",
+    "retrieved_at": "2026-12-09T11:06:54.684Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/nvidia-nvtx-cu12/",
+    "title": "nvidia-nvtx-cu12 \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:31.768Z",
+    "source_sha256": "7d082e5011b1315f1134862c48bfa15f87bd6540bea3d90b76c9316a7438edd1",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "nvidia-nvtx-cu12",
+    "status": 200
+  },
+  {
+    "source_url": "https://pypi.org/project/Twisted/",
+    "title": "Twisted \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/twisted/",
+        "label": "Twisted"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:45.438Z",
+    "source_sha256": "90daae74b828f9496d101e96ee9f4a70b075e2bf808641a504300fcd66c1699a",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "twisted",
+    "status": 200
+  },
+  {
+    "package": "nvidia-cuda-cccl",
+    "status": 200,
+    "title": "nvidia-cuda-cccl \u00b7 PyPI",
+    "source_url": "https://pypi.org/project/nvidia-cuda-cccl/",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/nvidia/",
+        "label": "NVIDIA"
+      }
+    ],
+    "source_sha256": "f433b14f2d79ee71745a983878c8fb9a4740ff1aed34f336a8e14075b9386cb6",
+    "retrieved_at": "2026-12-09T11:06:55.071Z"
+  },
+  {
+    "source_url": "https://pypi.org/project/logfire-sdk/",
+    "title": "logfire-sdk \u00b7 PyPI",
+    "ownership_sections_present": true,
+    "registry_links": [
+      {
+        "heading": "Owner",
+        "href": "/org/pydantic/",
+        "label": "Pydantic"
+      }
+    ],
+    "retrieved_at": "2026-12-09T11:07:35.997Z",
+    "source_sha256": "5ec3d0560fce3ec7306c1805c5ddcb1fe6d3ce5a646df9fb4a2494b20c455b27",
+    "retrieval_method": "native Chrome rendered DOM",
+    "package": "logfire-sdk",
+    "status": 200
+  }
+]

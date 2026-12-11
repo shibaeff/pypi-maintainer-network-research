@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cusolver-cu12",
+  "version": "11.7.5.82",
+  "summary": "CUDA solver native runtime libraries",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "CUDA solver native runtime libraries"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cusolver-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.419942+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusolver-cu12/json",
+    "raw_sha256": "af5fadc3cd269f921a6705cb52a9194d746021b8ff734965f5740357dc042454",
+    "raw_bytes": 52927
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

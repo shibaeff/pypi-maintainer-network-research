@@ -1,0 +1,46 @@
+{
+  "package": "poetry-core",
+  "retrieved_at": "2026-12-09T11:05:26.859098+00:00",
+  "declared_rosters": [
+    {
+      "source_url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 7,
+      "distinct_named_entries": 7,
+      "names": [
+        "Arun Babu Neelicattu",
+        "Bjorn Neergaard",
+        "Branch Vincent",
+        "Randy D\u00f6ring",
+        "Steph Samson",
+        "finswimmer",
+        "Bartosz Sokorski"
+      ],
+      "source_sha256": "452473f14885c8871ffec8b5e82833d4769da96b1dd2c313ea46f2518dcebf0a",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    },
+    {
+      "source_url": "https://raw.githubusercontent.com/python-poetry/poetry-core/HEAD/pyproject.toml",
+      "field": "project.maintainers",
+      "declared_entries": 7,
+      "distinct_named_entries": 7,
+      "names": [
+        "Arun Babu Neelicattu",
+        "Bjorn Neergaard",
+        "Branch Vincent",
+        "Randy D\u00f6ring",
+        "Steph Samson",
+        "finswimmer",
+        "Bartosz Sokorski"
+      ],
+      "source_sha256": "fa4d52e469b2699afd7be7a8018a304c807fb59ce8c230b01ebf3f5bc732ba3d",
+      "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+    }
+  ],
+  "errors": [],
+  "scope": "current repository declarations, not registry permissions or historical snapshot",
+  "repository_candidates": [
+    "python-poetry/poetry",
+    "python-poetry/poetry-core"
+  ]
+}

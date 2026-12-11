@@ -1,0 +1,16 @@
+{
+  "package": "maxminddb",
+  "status": 200,
+  "title": "maxminddb \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/maxminddb/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/maxmind/",
+      "label": "MaxMind, Inc."
+    }
+  ],
+  "source_sha256": "2acee0a5c393ebb2f36e77ed002741188a1a31ade4dcf765e2c6c090c8a3986b",
+  "retrieved_at": "2026-12-09T11:06:53.295Z"
+}

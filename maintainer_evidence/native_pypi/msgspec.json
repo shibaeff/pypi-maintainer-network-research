@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/msgspec/",
+  "title": "msgspec \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/msgspec/",
+      "label": "msgspec"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:42.744Z",
+  "source_sha256": "b845cb3af712a160123c5727c200d15dc1d0b8c48f337cd7015a2735855d9650",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "msgspec",
+  "status": 200
+}

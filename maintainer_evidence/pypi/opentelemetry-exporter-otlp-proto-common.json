@@ -1,0 +1,23 @@
+{
+  "name": "opentelemetry-exporter-otlp-proto-common",
+  "version": "1.46.1",
+  "summary": "OpenTelemetry Protobuf encoding",
+  "project_urls": {
+    "Homepage": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-common",
+    "Repository": "https://github.com/open-telemetry/opentelemetry-python"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "OpenTelemetry Protobuf Encoding",
+    "==============================="
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/opentelemetry-exporter-otlp-proto-common/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.435349+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/opentelemetry-exporter-otlp-proto-common/json",
+    "raw_sha256": "268752f6d1b451f5c8007524a84f9ff95dc89c1fa185c3044f2e5134d9cfc1f2",
+    "raw_bytes": 74369
+  }
+}

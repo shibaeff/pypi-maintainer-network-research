@@ -1,0 +1,25 @@
+{
+  "name": "tox",
+  "version": "4.68.0",
+  "summary": "tox is a generic virtualenv management and test command line tool",
+  "project_urls": {
+    "Changelog": "https://tox.wiki/en/latest/changelog.html",
+    "Documentation": "https://tox.wiki",
+    "Homepage": "https://tox.wiki",
+    "Source": "https://github.com/tox-dev/tox",
+    "Tracker": "https://github.com/tox-dev/tox/issues"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "[![Supported Python versions](https://img.shields.io/pypi/pyversions/tox.svg)](https://pypi.org/project/tox/)"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/tox/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.548653+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/tox/json",
+    "raw_sha256": "8502168c58304a7fb6260109ad30e75b4621759997f0228475fd2ddfaaae3251",
+    "raw_bytes": 527582
+  }
+}

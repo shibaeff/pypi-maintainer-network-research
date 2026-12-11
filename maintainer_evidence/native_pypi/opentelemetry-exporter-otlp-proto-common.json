@@ -1,0 +1,16 @@
+{
+  "package": "opentelemetry-exporter-otlp-proto-common",
+  "status": 200,
+  "title": "opentelemetry-exporter-otlp-proto-common \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/opentelemetry/",
+      "label": "OpenTelemetry"
+    }
+  ],
+  "source_sha256": "f3600805d8e77afe06de0fcc414db57cda7fd6adeaa93148449a453132f2355d",
+  "retrieved_at": "2026-12-09T11:06:48.673Z"
+}

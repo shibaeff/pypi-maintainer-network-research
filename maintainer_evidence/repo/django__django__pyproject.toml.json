@@ -1,0 +1,14 @@
+{
+  "repository": "django/django",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/django/django/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:33.193608+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/django/django/HEAD/pyproject.toml",
+    "raw_sha256": "20caecb516eb66319d9da758b4ce054eccd015852ca1c3ad4132c892badd4041",
+    "raw_bytes": 2336
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-nvshmem-cu13",
+  "version": "3.9.1",
+  "summary": "NVIDIA NVSHMEM library",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-nvshmem-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.596233+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvshmem-cu13/json",
+    "raw_sha256": "99214d5c78d48e5ea83e9ce1fff4fa2986c3fad40998fc9a5e6a28d2cd9aedfc",
+    "raw_bytes": 24641
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

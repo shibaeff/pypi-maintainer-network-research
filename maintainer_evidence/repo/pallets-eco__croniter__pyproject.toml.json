@@ -1,0 +1,14 @@
+{
+  "repository": "pallets-eco/croniter",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pallets-eco/croniter/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:36.719495+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets-eco/croniter/HEAD/pyproject.toml",
+    "raw_sha256": "73fbae780459513a136995409aca9ec1b21bc1aa6a6a4bec8d1e44899db6176e",
+    "raw_bytes": 2319
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

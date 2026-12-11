@@ -1,0 +1,1602 @@
+[
+  {
+    "url": "https://pypi.org/pypi/click/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.648087+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/click/json",
+    "raw_sha256": "e509b359020b9623596f4e086c6092c94e6986dad55fd02b067e0e221e151110",
+    "raw_bytes": 104041
+  },
+  {
+    "url": "https://pypi.org/pypi/typing-inspection/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.578090+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/typing-inspection/json",
+    "raw_sha256": "2f0ccd72debc44bcf425de1ae36426eb9cf1c2f36f83de99fb68f713b7da3192",
+    "raw_bytes": 21970
+  },
+  {
+    "url": "https://pypi.org/pypi/attrs/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.647706+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/attrs/json",
+    "raw_sha256": "2e33bd22386702899e76471b04f3211f7e108ee96b288699e58fd4bc2f01c1d6",
+    "raw_bytes": 67163
+  },
+  {
+    "url": "https://pypi.org/pypi/markupsafe/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.579559+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/markupsafe/json",
+    "raw_sha256": "b3050a5783f4d6141ad0815e5316a21a14c9906afdec919cc0623b2e2f02ca77",
+    "raw_bytes": 1019822
+  },
+  {
+    "url": "https://pypi.org/pypi/jinja2/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.799403+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jinja2/json",
+    "raw_sha256": "f944a0ab4808f42bd0523158b2a78d2638eee650f664ccd9a9a3d6630a298bd4",
+    "raw_bytes": 78076
+  },
+  {
+    "url": "https://pypi.org/pypi/jsonschema/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.964284+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jsonschema/json",
+    "raw_sha256": "697a0d4384e479461a5c84357a5d0d495dd1aeec1f42ad13ae7209112faaaec9",
+    "raw_bytes": 178092
+  },
+  {
+    "url": "https://pypi.org/pypi/referencing/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.953619+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/referencing/json",
+    "raw_sha256": "8cade92a4e786c196bbfad784526a6344d77f0d4ff54970e8ed448085c4556d6",
+    "raw_bytes": 172466
+  },
+  {
+    "url": "https://pypi.org/pypi/jsonschema-specifications/json",
+    "retrieval_timestamp": "2026-12-09T11:04:25.960127+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jsonschema-specifications/json",
+    "raw_sha256": "325493907e2e79ab6279d22ea3526ff2dd615d6f35e1ac4040619d7d89e35019",
+    "raw_bytes": 45472
+  },
+  {
+    "url": "https://pypi.org/pypi/sniffio/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.149567+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/sniffio/json",
+    "raw_sha256": "e9af8ee27171c4cbf1086c7fef5119e266a219b0cac54fee61609de1eab103d9",
+    "raw_bytes": 14337
+  },
+  {
+    "url": "https://pypi.org/pypi/werkzeug/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.320319+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/werkzeug/json",
+    "raw_sha256": "c8eef9776f47f1ccebe773eed4985be3580ceeacd6c4d3393cc59cc0b2383af2",
+    "raw_bytes": 155517
+  },
+  {
+    "url": "https://pypi.org/pypi/opentelemetry-exporter-otlp-proto-common/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.435349+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/opentelemetry-exporter-otlp-proto-common/json",
+    "raw_sha256": "268752f6d1b451f5c8007524a84f9ff95dc89c1fa185c3044f2e5134d9cfc1f2",
+    "raw_bytes": 74369
+  },
+  {
+    "url": "https://pypi.org/pypi/exceptiongroup/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.454213+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/exceptiongroup/json",
+    "raw_sha256": "f4c028296ab8b23cf83021a04c611466121fb6e0753691ede073b3942cc023de",
+    "raw_bytes": 48525
+  },
+  {
+    "url": "https://pypi.org/pypi/itsdangerous/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.575143+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/itsdangerous/json",
+    "raw_sha256": "ded24c79f1c64c9d01948931f45efe6fce2cef68ca075cd9299f5893602ad16c",
+    "raw_bytes": 32101
+  },
+  {
+    "url": "https://pypi.org/pypi/flask/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.778252+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/flask/json",
+    "raw_sha256": "2bebc9ab169de02f525a8460feaedbb6f32960eb9125800d9afb83cd10c25a80",
+    "raw_bytes": 88766
+  },
+  {
+    "url": "https://pypi.org/pypi/python-discovery/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.712678+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/python-discovery/json",
+    "raw_sha256": "c2756201040a077ca2160edac7ceccf9947b845053d100801d3dc7ccd9489fa9",
+    "raw_bytes": 70715
+  },
+  {
+    "url": "https://pypi.org/pypi/blinker/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.891888+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/blinker/json",
+    "raw_sha256": "62983e48a3c28402a76bcf7c881a6587a0d3c57a09bbd0a175f3de8162e3cc08",
+    "raw_bytes": 24207
+  },
+  {
+    "url": "https://pypi.org/pypi/pymupdf/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.862953+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/pymupdf/json",
+    "raw_sha256": "91db98df2ae47e0c8a011e6732b714e5ea1a293f6102576c3f31c13da57501bc",
+    "raw_bytes": 2552748
+  },
+  {
+    "url": "https://pypi.org/pypi/litellm/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.056088+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/litellm/json",
+    "raw_sha256": "a9da51f03f2a5d445fafdc7c9c8339a3a1584cee2e47755253ebde3672cf129c",
+    "raw_bytes": 2469904
+  },
+  {
+    "url": "https://pypi.org/pypi/cachecontrol/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.109934+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/cachecontrol/json",
+    "raw_sha256": "7448b715dc2f8d9763c1b63981d0e911e744b647b0e3dddce7a3c278d8e1383c",
+    "raw_bytes": 58491
+  },
+  {
+    "url": "https://pypi.org/pypi/croniter/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.246328+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/croniter/json",
+    "raw_sha256": "cfdb6a05e1b14a5a8c351f7415f43b0ed657f1e9949fa5b82e0100b28992f0d7",
+    "raw_bytes": 171676
+  },
+  {
+    "url": "https://pypi.org/pypi/poetry-core/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.399186+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/poetry-core/json",
+    "raw_sha256": "fe8de672becd4c00b8562dca56cafa72e1f207a86f195538e50d5cc2d0459e3b",
+    "raw_bytes": 111550
+  },
+  {
+    "url": "https://pypi.org/pypi/jupyterlab-pygments/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.574440+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jupyterlab-pygments/json",
+    "raw_sha256": "86e2590035983aa00251b0874fcdd67ad2dbd8c7f5e826f296a1a0101ab599ed",
+    "raw_bytes": 17398
+  },
+  {
+    "url": "https://pypi.org/pypi/django/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.497257+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/django/json",
+    "raw_sha256": "570edaf0ef86fe9d59a26428bad6880621d475f2adb5fe56fb468fa2150ea6ca",
+    "raw_bytes": 635213
+  },
+  {
+    "url": "https://pypi.org/pypi/posthog/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.887348+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/posthog/json",
+    "raw_sha256": "13db8027a1b33829bad37d202f5d4435e73d8d7b3fe12746099f70dbc0dcec78",
+    "raw_bytes": 672992
+  },
+  {
+    "url": "https://pypi.org/pypi/poetry/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.904937+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/poetry/json",
+    "raw_sha256": "a458a3a195436f687c3fa1f10362fcf684db994e5a6cd08ab7558ed383a59b13",
+    "raw_bytes": 316956
+  },
+  {
+    "url": "https://pypi.org/pypi/crashtest/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.874654+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/crashtest/json",
+    "raw_sha256": "dc54cadc515e84e04556d5f91481ed2ee6522e2dff85d8262920110d5f4229e2",
+    "raw_bytes": 9418
+  },
+  {
+    "url": "https://pypi.org/pypi/opentelemetry-instrumentation-threading/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.201671+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/opentelemetry-instrumentation-threading/json",
+    "raw_sha256": "dcc4846fb711e445e4a078be01faac5715de0cb05ea5860ed29961119bc1c834",
+    "raw_bytes": 62731
+  },
+  {
+    "url": "https://pypi.org/pypi/trio/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.201921+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/trio/json",
+    "raw_sha256": "6e8dc74c792cab8d375f34715b45d78acc0c1bea8f88dbebbfda4a03efd2aa61",
+    "raw_bytes": 78250
+  },
+  {
+    "url": "https://pypi.org/pypi/msgspec/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.304823+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/msgspec/json",
+    "raw_sha256": "bb6cd51c84f31298183fcc80f0cd9040897bd3db0f09fdcf641cf93c7fa63bf1",
+    "raw_bytes": 1092840
+  },
+  {
+    "url": "https://pypi.org/pypi/jupyterlab/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.428827+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jupyterlab/json",
+    "raw_sha256": "ee36b324a1e9a68a1520996c033967832da925a5329816a436ea79e900484280",
+    "raw_bytes": 972856
+  },
+  {
+    "url": "https://pypi.org/pypi/genai-prices/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.668412+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/genai-prices/json",
+    "raw_sha256": "e806a03c55ed670aaf9eb502b149871f5f3dff3d270b9f4986e60c77e712a15f",
+    "raw_bytes": 143809
+  },
+  {
+    "url": "https://pypi.org/pypi/jupyterlab-server/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.668654+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/jupyterlab-server/json",
+    "raw_sha256": "e0a4410cfbb5ce1c7f04dfe4d833765d988700707c75f113d176e1754ad56499",
+    "raw_bytes": 191172
+  },
+  {
+    "url": "https://pypi.org/pypi/logfire-api/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.821361+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/logfire-api/json",
+    "raw_sha256": "16874c5b7c87a933c1c3de22af6bb4cacb2ade8d2828ab53c3487e9025ce43e8",
+    "raw_bytes": 254901
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nccl-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:28.965991+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nccl-cu12/json",
+    "raw_sha256": "52b51d0435c01fc58ceeb060c6ee1a1c1879303e08bb23eee43a9f368c82515d",
+    "raw_bytes": 57348
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nccl-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.031360+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nccl-cu13/json",
+    "raw_sha256": "b3ed298f492197e760af7e67650b95eddb02f1d5024dfa439d3a7b409d709246",
+    "raw_bytes": 30310
+  },
+  {
+    "url": "https://pypi.org/pypi/pymupdf-layout/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.031570+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/pymupdf-layout/json",
+    "raw_sha256": "16e5cd6f3bec10d568c66212966427817de951aa66640da8dda18ff5094e2361",
+    "raw_bytes": 35079
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cudnn-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.124942+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cudnn-cu13/json",
+    "raw_sha256": "2bbb50a12ae8caff432f7762dad78a2dc4daa165462e8c1a14b82908ea12692d",
+    "raw_bytes": 105573
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cublas/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.410819+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cublas/json",
+    "raw_sha256": "3876773b88edd2cb067f0e80858db7d5d2427d72163ecd1dd713b8b3945745a9",
+    "raw_bytes": 74117
+  },
+  {
+    "url": "https://pypi.org/pypi/cuda-toolkit/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.468012+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/cuda-toolkit/json",
+    "raw_sha256": "08eb1c6ddbf9373dbbe966cd6c9cc9fe87ba876e0cd1618fbadcfc25b138d648",
+    "raw_bytes": 62829
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvjitlink/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.421349+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvjitlink/json",
+    "raw_sha256": "96482ae418b6dfbddab2ddb6414c0663319ad63e5599a504a720cceeafb51057",
+    "raw_bytes": 45769
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvshmem-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.596233+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvshmem-cu13/json",
+    "raw_sha256": "99214d5c78d48e5ea83e9ce1fff4fa2986c3fad40998fc9a5e6a28d2cd9aedfc",
+    "raw_bytes": 24641
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-nvrtc/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.835847+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-nvrtc/json",
+    "raw_sha256": "2416162227fe5344b64380db67432616f8bd90171f345dbac6032a580445c562",
+    "raw_bytes": 47044
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cufft/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.861674+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufft/json",
+    "raw_sha256": "c63a97e8e26a87b4b119afbb9d4c7f7061cd118c17dbba543671df70265f0038",
+    "raw_bytes": 47048
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusparselt-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.938107+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparselt-cu13/json",
+    "raw_sha256": "62f889113b05e4fb3214b6109861230e4e3e9263965bf338dfb768128837a49f",
+    "raw_bytes": 33466
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusolver/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.936251+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusolver/json",
+    "raw_sha256": "be1c788faa411d25e48150565fdae97456fc779a9c6167ba315d76c442df991f",
+    "raw_bytes": 52224
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusparse/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.259334+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparse/json",
+    "raw_sha256": "5d5411404c6cbc35c3d33017783b15496e24c8fce9b1df8465b097889610fe1d",
+    "raw_bytes": 49681
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-runtime/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.308571+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-runtime/json",
+    "raw_sha256": "acd1a2f3bc743069e2341ec8ddd459004f96315b8812fb000df67381a57e48e7",
+    "raw_bytes": 47162
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cupti/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.351708+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cupti/json",
+    "raw_sha256": "65f46e4fafb3d83bc97834ec694e5a2b76c7e028cb74bdab42e35c6f1a1a6f2d",
+    "raw_bytes": 48428
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cufile/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.399977+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufile/json",
+    "raw_sha256": "68d02526045196e883aab460cab2306c5c79dd2a2fc69f06283f2dc1a361a1f8",
+    "raw_bytes": 28261
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvtx/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.642905+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvtx/json",
+    "raw_sha256": "065df2d1afd58299e12b293275737cc09be7b0816d61babe182ec77671fa1ec3",
+    "raw_bytes": 46220
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-curand/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.697607+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-curand/json",
+    "raw_sha256": "6b2eadfd59f58df62d8b50958a79b760b645f8020c2cdc6d64fbab36cf280d22",
+    "raw_bytes": 43044
+  },
+  {
+    "url": "https://pypi.org/pypi/maxminddb/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.758752+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/maxminddb/json",
+    "raw_sha256": "196831a003d5aeb534ff64b07366e1a7d9d576f0db544a1d78972fa2f8ff40a3",
+    "raw_bytes": 1051245
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cudnn-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.824370+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cudnn-cu12/json",
+    "raw_sha256": "9bd0f6f802700be6c464d174967a566bb2c8e90b16c7ef4ed5f0c7358a920988",
+    "raw_bytes": 159529
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cublas-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.076314+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cublas-cu12/json",
+    "raw_sha256": "e03bd3c4a5af3f26b49924741bb58048004f2b05fbd135e56e88216c6d509fad",
+    "raw_bytes": 59632
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-nvrtc-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.143985+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-nvrtc-cu12/json",
+    "raw_sha256": "04b3ac9b8bc1c5dce9b2e1b40a9bb670e5a14ad0a03b68ca96020cc6818fdd45",
+    "raw_bytes": 55864
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cufft-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.240195+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufft-cu12/json",
+    "raw_sha256": "35d5855f31b9c08ac4208913a7f9733c9ace2029738ac16dcc457b2011a73a2c",
+    "raw_bytes": 52936
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusparse-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.234108+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparse-cu12/json",
+    "raw_sha256": "9d522762b88a4c2f7eb73cdd138537755effbd7a3d4d1f1778cfd2eb81266914",
+    "raw_bytes": 53381
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusolver-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.419942+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusolver-cu12/json",
+    "raw_sha256": "af5fadc3cd269f921a6705cb52a9194d746021b8ff734965f5740357dc042454",
+    "raw_bytes": 52927
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvjitlink-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.520766+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvjitlink-cu12/json",
+    "raw_sha256": "81efa66c42b3cb81866d963c68ce363dcd542bc9075e40d1a070317dd2913c7e",
+    "raw_bytes": 54020
+  },
+  {
+    "url": "https://pypi.org/pypi/tox/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.548653+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/tox/json",
+    "raw_sha256": "8502168c58304a7fb6260109ad30e75b4621759997f0228475fd2ddfaaae3251",
+    "raw_bytes": 527582
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-runtime-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.548398+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-runtime-cu12/json",
+    "raw_sha256": "30a5209c4794cc63a9cf9fb45e4386d43fd069d03585b90414d47bd12446755e",
+    "raw_bytes": 53392
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-curand-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.859328+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-curand-cu12/json",
+    "raw_sha256": "a5df3fb5527da31278e3e4ec2bca27981cf7abc28ebb5eec3965e07933816fc1",
+    "raw_bytes": 51699
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cupti-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.904035+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cupti-cu12/json",
+    "raw_sha256": "e83046a1f832f55eacaba826cb2fb89fd87211d5e7ab96b52ac493bb43d9d438",
+    "raw_bytes": 53017
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvtx-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.946506+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvtx-cu12/json",
+    "raw_sha256": "92383bcfa5a43817563e5cd7ba86d94da67192ae913aca232694bca8159b0971",
+    "raw_bytes": 52486
+  },
+  {
+    "url": "https://pypi.org/pypi/twisted/json",
+    "retrieval_timestamp": "2026-12-09T11:04:32.006234+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/twisted/json",
+    "raw_sha256": "769c37907d0b5177e26b81797f5fa5afb8550c0da7a3f546b9cc37152760a7f6",
+    "raw_bytes": 246659
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cccl/json",
+    "retrieval_timestamp": "2026-12-09T11:04:32.305746+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cccl/json",
+    "raw_sha256": "616b2f09fdcb067bb78fdeb1295c56db5701709b3e8bd120b31f92edafbbfb16",
+    "raw_bytes": 45627
+  },
+  {
+    "url": "https://pypi.org/pypi/logfire-sdk/json",
+    "retrieval_timestamp": "2026-12-09T11:04:32.354666+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/logfire-sdk/json",
+    "raw_sha256": "8d1d9b23c8ff9503524b9fbe2dbbd8dba86d4f87ac5745f520c2703dfb4f9e68",
+    "raw_bytes": 34433
+  },
+  {
+    "url": "https://raw.githubusercontent.com/BerriAI/litellm/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:32.698136+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/BerriAI/litellm/HEAD/pyproject.toml",
+    "raw_sha256": "b1ec589e0fbf4d93e4d49549c8d83bccb6df7dd816fb61229c4dae93297eae0b",
+    "raw_bytes": 27322
+  },
+  {
+    "url": "https://raw.githubusercontent.com/BerriAI/litellm/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:32.698025+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/BerriAI/litellm/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:32.669534+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/agronholm/exceptiongroup/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:32.698236+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/agronholm/exceptiongroup/HEAD/pyproject.toml",
+    "raw_sha256": "ebbcb2cfeb018d5053d2f53fc365e65d7bd28595e840c7685e82e84d504c2186",
+    "raw_bytes": 2980
+  },
+  {
+    "url": "https://raw.githubusercontent.com/agronholm/exceptiongroup/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:33.170688+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/agronholm/exceptiongroup/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:33.207683+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/django/django/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:33.193608+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/django/django/HEAD/pyproject.toml",
+    "raw_sha256": "20caecb516eb66319d9da758b4ce054eccd015852ca1c3ad4132c892badd4041",
+    "raw_bytes": 2336
+  },
+  {
+    "url": "https://raw.githubusercontent.com/django/django/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:33.193726+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/django/django/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:33.656412+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:33.655006+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/pyproject.toml",
+    "raw_sha256": "a99a9f98277543b711949792ca1c7219fdfbdfea92652d8b92b6854aa65016f9",
+    "raw_bytes": 10895
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:33.711076+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:33.974437+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_pygments/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:34.170614+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_pygments/HEAD/pyproject.toml",
+    "raw_sha256": "7635fc88d8314b2a50fe860da45997868e9b19ff490d2f3bab033fcb316804fb",
+    "raw_bytes": 2501
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_pygments/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:34.170825+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_pygments/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:34.232605+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_server/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:34.469387+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_server/HEAD/pyproject.toml",
+    "raw_sha256": "f188d98af337dcc935d45cd5062d4b73eac4e1bc60d779429f1c07a2521fa652",
+    "raw_bytes": 7525
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_server/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:34.673670+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab_server/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:34.662927+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/maxmind/MaxMind-DB-Reader-python/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:34.624865+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/maxmind/MaxMind-DB-Reader-python/HEAD/pyproject.toml",
+    "raw_sha256": "25a3ad11d0b27bcd8a18fc46177efb8923b5294e5cda5249b12d70f4b0f406c7",
+    "raw_bytes": 3739
+  },
+  {
+    "url": "https://raw.githubusercontent.com/maxmind/MaxMind-DB-Reader-python/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:34.977040+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/maxmind/MaxMind-DB-Reader-python/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:35.135488+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:35.206210+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/pyproject.toml",
+    "raw_sha256": "e506a37d9cbc7783566a4ebf6450b29738955c4dac45e5ab68319c0af6034779",
+    "raw_bytes": 4124
+  },
+  {
+    "url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:35.196222+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:35.507848+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:35.660872+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python/HEAD/pyproject.toml",
+    "raw_sha256": "bf5ad61da359be1b61a14beb921c85b5c62eb60561256b3b1fb9e9a4f097805e",
+    "raw_bytes": 9335
+  },
+  {
+    "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:35.685716+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:35.723391+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-contrib/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:36.030976+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-contrib/HEAD/pyproject.toml",
+    "raw_sha256": "58aa0b414f47662e35eafbb00108e0ca9c10699cfaef0497ce49e62a1139e87c",
+    "raw_bytes": 13628
+  },
+  {
+    "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-contrib/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:36.183611+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-python-contrib/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:36.175734+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets-eco/blinker/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:36.188612+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets-eco/blinker/HEAD/pyproject.toml",
+    "raw_sha256": "15282c47ae7a34e94d54691d8146dbbb708e6f9c270298fa68edae446a73fefc",
+    "raw_bytes": 4336
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets-eco/blinker/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:36.627047+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets-eco/blinker/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:36.737362+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets-eco/croniter/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:36.719495+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets-eco/croniter/HEAD/pyproject.toml",
+    "raw_sha256": "73fbae780459513a136995409aca9ec1b21bc1aa6a6a4bec8d1e44899db6176e",
+    "raw_bytes": 2319
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets-eco/croniter/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:36.721926+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets-eco/croniter/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:37.154048+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/click/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:37.185772+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/click/HEAD/pyproject.toml",
+    "raw_sha256": "6ea67f72bf3329db979bad96f8719435eda9b7e3d7e0619fcff346f97a7db741",
+    "raw_bytes": 5324
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/click/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:37.246620+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/click/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:37.314623+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/flask/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:37.690101+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/flask/HEAD/pyproject.toml",
+    "raw_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+    "raw_bytes": 6424
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/flask/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:37.718695+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/flask/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:37.689780+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/itsdangerous/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:37.786719+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/itsdangerous/HEAD/pyproject.toml",
+    "raw_sha256": "201c20759a79bd30b8fcb38ce5539ed1dc28ff2b39d4f9742a6a54d696033a79",
+    "raw_bytes": 4444
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/itsdangerous/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:38.202094+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/itsdangerous/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:38.239844+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:38.229175+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/pyproject.toml",
+    "raw_sha256": "b62064bf51527e22712e9b307c6948ce7261ef9cca65d7d7e5c0e0996630dcb3",
+    "raw_bytes": 4567
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:38.266792+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:38.711333+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:38.743696+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/pyproject.toml",
+    "raw_sha256": "d6b94472e74f46bf0e6bb6773ebf27b23d4ca9f6204671a6b5e4095cbc196948",
+    "raw_bytes": 5379
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:38.804350+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:38.805116+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/werkzeug/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:39.196505+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets/werkzeug/HEAD/pyproject.toml",
+    "raw_sha256": "034eea464e7de4832889cd6268030f576097ad969387b988a40fe9a0be17c56d",
+    "raw_bytes": 5409
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/werkzeug/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:39.200786+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pallets/werkzeug/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:39.242973+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:39.210490+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/pyproject.toml",
+    "raw_sha256": "a2a7302813c3675ab0e898b0af194c792c9ff1f0e11788d2534726188410c85b",
+    "raw_bytes": 5666
+  },
+  {
+    "url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:39.700412+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:39.744792+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/psf/cachecontrol/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:39.686733+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/psf/cachecontrol/HEAD/pyproject.toml",
+    "raw_sha256": "a2196de77806aceab00eb7322738079efd7fd48da1dd9a1e4fe09ac933bf7976",
+    "raw_bytes": 2129
+  },
+  {
+    "url": "https://raw.githubusercontent.com/psf/cachecontrol/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:39.787366+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/psf/cachecontrol/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:40.133233+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/genai-prices/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:40.203036+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pydantic/genai-prices/HEAD/pyproject.toml",
+    "raw_sha256": "8843d28546cf4cb33ab581053db4612ba8c07360b5b54ec64f5e53e72eeb18ac",
+    "raw_bytes": 3864
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/genai-prices/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:40.273679+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/genai-prices/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:40.335797+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/logfire/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:40.552562+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pydantic/logfire/HEAD/pyproject.toml",
+    "raw_sha256": "78eed1645498b591e3de36e007a37b3261210f5dc78448affcb9a7b6b77f138d",
+    "raw_bytes": 14832
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/logfire/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:40.609834+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/logfire/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:40.729325+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/typing-inspection/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:40.870724+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pydantic/typing-inspection/HEAD/pyproject.toml",
+    "raw_sha256": "bc15d4ab054e91b56589ff2b8362166af1e7beb07e1d1dd79ab3fc0068f95433",
+    "raw_bytes": 3005
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/typing-inspection/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:41.076822+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pydantic/typing-inspection/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:41.093604+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pymupdf/pymupdf/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:41.225122+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pymupdf/pymupdf/HEAD/pyproject.toml",
+    "raw_sha256": "d1051651dc236a0ed7cdc92c64391fd30a90157267ebdb6787e389dfd52863ed",
+    "raw_bytes": 93
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pymupdf/pymupdf/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:41.406502+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pymupdf/pymupdf/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:41.593626+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-jsonschema/jsonschema/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:41.610916+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/python-jsonschema/jsonschema/HEAD/pyproject.toml",
+    "raw_sha256": "009fd631b4b99b016ff62d486f5b0975e1845fe16f0299ddf19db4c4b41499ac",
+    "raw_bytes": 6876
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-jsonschema/jsonschema/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:41.801171+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-jsonschema/jsonschema/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:41.900828+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:42.116610+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/pyproject.toml",
+    "raw_sha256": "452473f14885c8871ffec8b5e82833d4769da96b1dd2c313ea46f2518dcebf0a",
+    "raw_bytes": 5591
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:42.116961+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:42.296549+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-trio/sniffio/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:42.407918+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/python-trio/sniffio/HEAD/pyproject.toml",
+    "raw_sha256": "53fd883fb02efedb39e06d56ac9a4ac588eb20cb5955e990b28aa6f4a40e3c69",
+    "raw_bytes": 1738
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-trio/sniffio/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:42.552984+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-trio/sniffio/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:42.614507+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-trio/trio/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:42.814049+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/python-trio/trio/HEAD/pyproject.toml",
+    "raw_sha256": "acbc83563f96351d579d5968d297a7093bce8968513dc8ff3a7306cbfef838f9",
+    "raw_bytes": 11056
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-trio/trio/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:42.978554+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/python-trio/trio/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:43.106145+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sdispater/crashtest/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:43.127064+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/sdispater/crashtest/HEAD/pyproject.toml",
+    "raw_sha256": "f5a410596e5b7fab6dd69ee85a15f99c1094b3030ed798f4541662be3bba046e",
+    "raw_bytes": 1183
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sdispater/crashtest/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:43.345663+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sdispater/crashtest/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:43.494222+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sponsors/Julian/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:43.550372+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sponsors/Julian/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:43.633976+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sponsors/Julian/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:43.870728+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sponsors/hynek/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:44.012423+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sponsors/hynek/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:44.016772+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sponsors/hynek/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:44.107965+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:44.361389+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/pyproject.toml",
+    "raw_sha256": "e82c2be5ee8ccf3f78e1bc834c975af1d4dc94e49f41809c20cf3fa3ff394745",
+    "raw_bytes": 10641
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:44.538836+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:44.544212+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tox-dev/tox/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:44.537405+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/tox-dev/tox/HEAD/pyproject.toml",
+    "raw_sha256": "89f642a20e1c4a4c088070264d8eb8fecfaa44f7a9893e6a5359776633e8e700",
+    "raw_bytes": 11293
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tox-dev/tox/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:44.945010+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tox-dev/tox/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:44.987386+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/twisted/twisted/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:45.083576+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/twisted/twisted/HEAD/pyproject.toml",
+    "raw_sha256": "51e846896b8eb935b57d5a8a4976be9c6323fac38ce2336aaef7767da06b3fbc",
+    "raw_bytes": 27312
+  },
+  {
+    "url": "https://raw.githubusercontent.com/twisted/twisted/HEAD/MAINTAINERS.md",
+    "retrieval_timestamp": "2026-12-09T11:04:45.098760+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/twisted/twisted/HEAD/GOVERNANCE.md",
+    "retrieval_timestamp": "2026-12-09T11:04:45.457673+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+    "retrieval_timestamp": "2026-12-09T11:05:40.432947+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html",
+    "raw_sha256": "2552c96b4ea77687342d0009e51bf3d1cb25013202ccb72dbfc183dd09fbbdea",
+    "raw_bytes": 195051
+  },
+  {
+    "url": "https://docs.nvidia.com/deeplearning/cudnn/installation/latest/python.html",
+    "retrieval_timestamp": "2026-12-09T11:05:40.425920+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://docs.nvidia.com/deeplearning/nccl/install-guide/index.html",
+    "retrieval_timestamp": "2026-12-09T11:05:40.433057+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/deeplearning/nccl/install-guide/index.html",
+    "raw_sha256": "094a46bb06d79fd7f56e93733802482b3d0d93699b1b8af375d0ed270cda27a6",
+    "raw_bytes": 50689
+  },
+  {
+    "url": "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html",
+    "retrieval_timestamp": "2026-12-09T11:05:40.433178+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html",
+    "raw_sha256": "b9b6ed38419e3d60a0e3f99a4003d573e38ee40f7b81bbeed5c2ef0788a9e339",
+    "raw_bytes": 61773
+  },
+  {
+    "url": "https://developer.nvidia.com/cuda-toolkit",
+    "retrieval_timestamp": "2026-12-09T11:05:40.892818+00:00",
+    "http_status": 200,
+    "final_url": "https://developer.nvidia.com/cuda/toolkit",
+    "raw_sha256": "5e938848e6169bc7b30db31e88b09ce093fa26093d8e7152ad9a0819cd0aa6b0",
+    "raw_bytes": 47194
+  },
+  {
+    "url": "https://palletsprojects.com/people/",
+    "retrieval_timestamp": "2026-12-09T11:05:40.897610+00:00",
+    "http_status": 200,
+    "final_url": "https://palletsprojects.com/people/",
+    "raw_sha256": "4a26fce645a351dfe74b3b6fb92b7bfcc6ba4c3d86863fae8e81b86a0146b429",
+    "raw_bytes": 2917
+  },
+  {
+    "url": "https://artifex.com/products/pymupdf/",
+    "retrieval_timestamp": "2026-12-09T11:05:41.011332+00:00",
+    "http_status": 200,
+    "final_url": "https://artifex.com/products#pymupdf",
+    "raw_sha256": "2058f7eb0b22020661d7a6554999cd7b76c19d7aa8775e3414ab60a83e269320",
+    "raw_bytes": 257394
+  },
+  {
+    "url": "https://posthog.com/docs/libraries/python",
+    "retrieval_timestamp": "2026-12-09T11:05:41.455566+00:00",
+    "http_status": 200,
+    "final_url": "https://posthog.com/docs/libraries/python",
+    "raw_sha256": "719f40444ab797da6e27594f19e7b3457f32e2d6df7f6f0fb2787eaddc64703c",
+    "raw_bytes": 4000000
+  },
+  {
+    "url": "https://pydantic.dev/logfire",
+    "retrieval_timestamp": "2026-12-09T11:05:41.619618+00:00",
+    "http_status": 200,
+    "final_url": "https://pydantic.dev/logfire",
+    "raw_sha256": "abd2397c68c3a6e6ce47f6ade1096d76676eca8be4158dcd8dfe9bc803b0d3d2",
+    "raw_bytes": 10523
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nccl-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.529811+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nccl-cu12/json",
+    "raw_sha256": "52b51d0435c01fc58ceeb060c6ee1a1c1879303e08bb23eee43a9f368c82515d",
+    "raw_bytes": 57348
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nccl-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.527361+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nccl-cu13/json",
+    "raw_sha256": "b3ed298f492197e760af7e67650b95eddb02f1d5024dfa439d3a7b409d709246",
+    "raw_bytes": 30310
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cudnn-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.529902+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cudnn-cu13/json",
+    "raw_sha256": "2bbb50a12ae8caff432f7762dad78a2dc4daa165462e8c1a14b82908ea12692d",
+    "raw_bytes": 105573
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cublas/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.529975+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cublas/json",
+    "raw_sha256": "3876773b88edd2cb067f0e80858db7d5d2427d72163ecd1dd713b8b3945745a9",
+    "raw_bytes": 74117
+  },
+  {
+    "url": "https://pypi.org/pypi/cuda-toolkit/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.863136+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/cuda-toolkit/json",
+    "raw_sha256": "08eb1c6ddbf9373dbbe966cd6c9cc9fe87ba876e0cd1618fbadcfc25b138d648",
+    "raw_bytes": 62829
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvjitlink/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.878493+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvjitlink/json",
+    "raw_sha256": "96482ae418b6dfbddab2ddb6414c0663319ad63e5599a504a720cceeafb51057",
+    "raw_bytes": 45769
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvshmem-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.878617+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvshmem-cu13/json",
+    "raw_sha256": "99214d5c78d48e5ea83e9ce1fff4fa2986c3fad40998fc9a5e6a28d2cd9aedfc",
+    "raw_bytes": 24641
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-nvrtc/json",
+    "retrieval_timestamp": "2026-12-09T11:05:42.863326+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-nvrtc/json",
+    "raw_sha256": "2416162227fe5344b64380db67432616f8bd90171f345dbac6032a580445c562",
+    "raw_bytes": 47044
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cufft/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.189199+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufft/json",
+    "raw_sha256": "c63a97e8e26a87b4b119afbb9d4c7f7061cd118c17dbba543671df70265f0038",
+    "raw_bytes": 47048
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusparselt-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.226998+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparselt-cu13/json",
+    "raw_sha256": "62f889113b05e4fb3214b6109861230e4e3e9263965bf338dfb768128837a49f",
+    "raw_bytes": 33466
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusolver/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.229558+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusolver/json",
+    "raw_sha256": "be1c788faa411d25e48150565fdae97456fc779a9c6167ba315d76c442df991f",
+    "raw_bytes": 52224
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusparse/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.229678+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparse/json",
+    "raw_sha256": "5d5411404c6cbc35c3d33017783b15496e24c8fce9b1df8465b097889610fe1d",
+    "raw_bytes": 49681
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-runtime/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.425954+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-runtime/json",
+    "raw_sha256": "acd1a2f3bc743069e2341ec8ddd459004f96315b8812fb000df67381a57e48e7",
+    "raw_bytes": 47162
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cupti/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.474923+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cupti/json",
+    "raw_sha256": "65f46e4fafb3d83bc97834ec694e5a2b76c7e028cb74bdab42e35c6f1a1a6f2d",
+    "raw_bytes": 48428
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cufile/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.578530+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufile/json",
+    "raw_sha256": "68d02526045196e883aab460cab2306c5c79dd2a2fc69f06283f2dc1a361a1f8",
+    "raw_bytes": 28261
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvtx/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.580903+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvtx/json",
+    "raw_sha256": "065df2d1afd58299e12b293275737cc09be7b0816d61babe182ec77671fa1ec3",
+    "raw_bytes": 46220
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-curand/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.785132+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-curand/json",
+    "raw_sha256": "6b2eadfd59f58df62d8b50958a79b760b645f8020c2cdc6d64fbab36cf280d22",
+    "raw_bytes": 43044
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cudnn-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.832296+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cudnn-cu12/json",
+    "raw_sha256": "9bd0f6f802700be6c464d174967a566bb2c8e90b16c7ef4ed5f0c7358a920988",
+    "raw_bytes": 159529
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cublas-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.918835+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cublas-cu12/json",
+    "raw_sha256": "e03bd3c4a5af3f26b49924741bb58048004f2b05fbd135e56e88216c6d509fad",
+    "raw_bytes": 59632
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-nvrtc-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:43.926702+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-nvrtc-cu12/json",
+    "raw_sha256": "04b3ac9b8bc1c5dce9b2e1b40a9bb670e5a14ad0a03b68ca96020cc6818fdd45",
+    "raw_bytes": 55864
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cufft-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.156682+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cufft-cu12/json",
+    "raw_sha256": "35d5855f31b9c08ac4208913a7f9733c9ace2029738ac16dcc457b2011a73a2c",
+    "raw_bytes": 52936
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusparse-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.195563+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparse-cu12/json",
+    "raw_sha256": "9d522762b88a4c2f7eb73cdd138537755effbd7a3d4d1f1778cfd2eb81266914",
+    "raw_bytes": 53381
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cusolver-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.292510+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusolver-cu12/json",
+    "raw_sha256": "af5fadc3cd269f921a6705cb52a9194d746021b8ff734965f5740357dc042454",
+    "raw_bytes": 52927
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvjitlink-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.314406+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvjitlink-cu12/json",
+    "raw_sha256": "81efa66c42b3cb81866d963c68ce363dcd542bc9075e40d1a070317dd2913c7e",
+    "raw_bytes": 54020
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-runtime-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.406399+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-runtime-cu12/json",
+    "raw_sha256": "30a5209c4794cc63a9cf9fb45e4386d43fd069d03585b90414d47bd12446755e",
+    "raw_bytes": 53392
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-curand-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.543656+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-curand-cu12/json",
+    "raw_sha256": "a5df3fb5527da31278e3e4ec2bca27981cf7abc28ebb5eec3965e07933816fc1",
+    "raw_bytes": 51699
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cupti-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.647173+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cupti-cu12/json",
+    "raw_sha256": "e83046a1f832f55eacaba826cb2fb89fd87211d5e7ab96b52ac493bb43d9d438",
+    "raw_bytes": 53017
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-nvtx-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.649809+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvtx-cu12/json",
+    "raw_sha256": "92383bcfa5a43817563e5cd7ba86d94da67192ae913aca232694bca8159b0971",
+    "raw_bytes": 52486
+  },
+  {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cccl/json",
+    "retrieval_timestamp": "2026-12-09T11:05:44.756888+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cccl/json",
+    "raw_sha256": "616b2f09fdcb067bb78fdeb1295c56db5701709b3e8bd120b31f92edafbbfb16",
+    "raw_bytes": 45627
+  },
+  {
+    "url": "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html",
+    "retrieval_timestamp": "2026-12-09T11:06:38.529478+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html",
+    "raw_sha256": "e7ee9546f2e45f23912582845b028c5e4d2c8ffd78708072e0a0d053a732604b",
+    "raw_bytes": 194106
+  },
+  {
+    "url": "https://docs.nvidia.com/deeplearning/cudnn/installation/latest/linux.html",
+    "retrieval_timestamp": "2026-12-09T11:06:38.615160+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/deeplearning/cudnn/installation/latest/linux.html",
+    "raw_sha256": "8ec8f22fa382a790b9a802f702011a0bcbcaeaa101cf127071d2676c1a7587e3",
+    "raw_bytes": 116146
+  },
+  {
+    "url": "https://docs.nvidia.com/deeplearning/nccl/install-guide/docs/installing-nccl.html",
+    "retrieval_timestamp": "2026-12-09T11:06:38.528195+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://docs.nvidia.com/cusparselt/getting_started.html",
+    "retrieval_timestamp": "2026-12-09T11:06:38.529184+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://docs.nvidia.com/nvshmem/api/using.html",
+    "retrieval_timestamp": "2026-12-09T11:06:38.977438+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/nvshmem/api/using.html",
+    "raw_sha256": "86ea46fff0b59a6b6216b25f0e67db07876976d17ae9ba78dc8deb33afaffc1e",
+    "raw_bytes": 330
+  },
+  {
+    "url": "https://developer.nvidia.com/cusparselt",
+    "retrieval_timestamp": "2026-12-09T11:07:27.203049+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://developer.nvidia.com/nccl",
+    "retrieval_timestamp": "2026-12-09T11:07:27.203362+00:00",
+    "http_status": 200,
+    "final_url": "https://developer.nvidia.com/nccl",
+    "raw_sha256": "57252c687423129889a9be58cfbf69bbdbad50a4eea2da96f7d7be8a18c0c804",
+    "raw_bytes": 31824
+  },
+  {
+    "url": "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html",
+    "retrieval_timestamp": "2026-12-09T11:07:27.217700+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/cuda/archive/12.9.1/cuda-installation-guide-linux/index.html",
+    "raw_sha256": "0a668e792766b605bc56cecda1f697f514eea7eaa4843c9ad7d0e22e5633d2cf",
+    "raw_bytes": 194106
+  },
+  {
+    "url": "https://docs.nvidia.com/deeplearning/cudnn/installation/latest/linux.html",
+    "retrieval_timestamp": "2026-12-09T11:07:27.201326+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/deeplearning/cudnn/installation/latest/linux.html",
+    "raw_sha256": "b2d5574baa67e542aa6a5aa3219b4771a5e3d13fcc4d962d999d43c1f1eb27a1",
+    "raw_bytes": 116146
+  },
+  {
+    "url": "https://docs.nvidia.com/deeplearning/nccl/install-guide/docs/installing-nccl.html",
+    "retrieval_timestamp": "2026-12-09T11:07:27.612145+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://docs.nvidia.com/cusparselt/getting_started.html",
+    "retrieval_timestamp": "2026-12-09T11:07:27.707992+00:00",
+    "http_status": 404,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://docs.nvidia.com/nvshmem/api/using.html",
+    "retrieval_timestamp": "2026-12-09T11:07:27.755131+00:00",
+    "http_status": 200,
+    "final_url": "https://docs.nvidia.com/nvshmem/api/using.html",
+    "raw_sha256": "86ea46fff0b59a6b6216b25f0e67db07876976d17ae9ba78dc8deb33afaffc1e",
+    "raw_bytes": 330
+  }
+]

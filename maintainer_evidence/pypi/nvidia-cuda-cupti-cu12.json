@@ -1,0 +1,23 @@
+{
+  "name": "nvidia-cuda-cupti-cu12",
+  "version": "12.9.79",
+  "summary": "CUDA profiling tools runtime libs.",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cuda-zone"
+  },
+  "home_page": "https://developer.nvidia.com/cuda-zone",
+  "description_snippets": [
+    "Provides libraries to enable third party tools using GPU profiling APIs."
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cuda-cupti-cu12/json",
+    "retrieval_timestamp": "2026-12-09T11:04:31.904035+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cuda-cupti-cu12/json",
+    "raw_sha256": "e83046a1f832f55eacaba826cb2fb89fd87211d5e7ab96b52ac493bb43d9d438",
+    "raw_bytes": 53017
+  },
+  "declared_author_name": "Nvidia CUDA Installer Team",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

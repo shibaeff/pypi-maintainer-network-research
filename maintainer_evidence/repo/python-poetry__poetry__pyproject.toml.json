@@ -1,0 +1,24 @@
+{
+  "repository": "python-poetry/poetry",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:42.116610+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/pyproject.toml",
+    "raw_sha256": "452473f14885c8871ffec8b5e82833d4769da96b1dd2c313ea46f2518dcebf0a",
+    "raw_bytes": 5591
+  },
+  "explicit_project_maintainers": [
+    "Arun Babu Neelicattu",
+    "Bjorn Neergaard",
+    "Branch Vincent",
+    "Randy Döring",
+    "Steph Samson",
+    "finswimmer",
+    "Bartosz Sokorski"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Arun Babu Neelicattu\", \"Bjorn Neergaard\", \"Branch Vincent\", \"Randy D\\u00f6ring\", \"Steph Samson\", \"finswimmer\", \"Bartosz Sokorski\"]"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "repository": "BerriAI/litellm",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/BerriAI/litellm/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:32.698136+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/BerriAI/litellm/HEAD/pyproject.toml",
+    "raw_sha256": "b1ec589e0fbf4d93e4d49549c8d83bccb6df7dd816fb61229c4dae93297eae0b",
+    "raw_bytes": 27322
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

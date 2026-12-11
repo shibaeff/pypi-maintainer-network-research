@@ -1,0 +1,16 @@
+{
+  "package": "flask",
+  "status": 200,
+  "title": "Flask \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/Flask/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/pallets/",
+      "label": "Pallets Projects"
+    }
+  ],
+  "source_sha256": "ca61e5a84e16de88ccf88d4487e767f9e0e52c8dbf443ebda3f0a7637b2c9607",
+  "retrieved_at": "2026-12-09T11:06:48.881Z"
+}

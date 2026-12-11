@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/nvidia-cudnn-cu12/",
+  "title": "nvidia-cudnn-cu12 \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:37.301Z",
+  "source_sha256": "adc6411872a2d694d991243d4eaacda0062efd9f36e6f9dea44dc74a0f7de315",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "nvidia-cudnn-cu12",
+  "status": 200
+}

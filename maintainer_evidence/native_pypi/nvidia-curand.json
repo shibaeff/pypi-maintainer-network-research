@@ -1,0 +1,17 @@
+{
+  "source_url": "https://pypi.org/project/nvidia-curand/",
+  "title": "nvidia-curand \u00b7 PyPI",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "retrieved_at": "2026-12-09T11:07:44.146Z",
+  "source_sha256": "b2317c78ec7fad705ffe1c8c8498e397d1d739813bc6e18d49e5184f8ed02f2b",
+  "retrieval_method": "native Chrome rendered DOM",
+  "package": "nvidia-curand",
+  "status": 200
+}

@@ -1,0 +1,659 @@
+[
+  {
+    "package": "click",
+    "retrieved_at": "2026-12-09T11:05:24.848308+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/pallets/click/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Pallets"
+        ],
+        "source_sha256": "6ea67f72bf3329db979bad96f8719435eda9b7e3d7e0619fcff346f97a7db741",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets/click"
+    ]
+  },
+  {
+    "package": "typing-inspection",
+    "retrieved_at": "2026-12-09T11:05:24.848567+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pydantic/typing-inspection",
+      "astral-sh/ruff"
+    ]
+  },
+  {
+    "package": "attrs",
+    "retrieved_at": "2026-12-09T11:05:24.848715+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/sponsors/hynek/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "sponsors/hynek",
+      "python-attrs/attrs",
+      "readme/featured"
+    ]
+  },
+  {
+    "package": "markupsafe",
+    "retrieved_at": "2026-12-09T11:05:24.848966+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/pallets/markupsafe/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Pallets"
+        ],
+        "source_sha256": "d6b94472e74f46bf0e6bb6773ebf27b23d4ca9f6204671a6b5e4095cbc196948",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets/markupsafe"
+    ]
+  },
+  {
+    "package": "jinja2",
+    "retrieved_at": "2026-12-09T11:05:25.071304+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/pallets/jinja/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Pallets"
+        ],
+        "source_sha256": "b62064bf51527e22712e9b307c6948ce7261ef9cca65d7d7e5c0e0996630dcb3",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets/jinja"
+    ]
+  },
+  {
+    "package": "jsonschema",
+    "retrieved_at": "2026-12-09T11:05:25.154292+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/sponsors/Julian/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "python-jsonschema/jsonschema",
+      "sponsors/Julian",
+      "python-jsonschema/check-jsonschema"
+    ]
+  },
+  {
+    "package": "referencing",
+    "retrieved_at": "2026-12-09T11:05:25.281945+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/sponsors/Julian/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "sponsors/Julian",
+      "python-jsonschema/referencing"
+    ]
+  },
+  {
+    "package": "jsonschema-specifications",
+    "retrieved_at": "2026-12-09T11:05:25.350524+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/sponsors/Julian/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "sponsors/Julian",
+      "python-jsonschema/jsonschema-specifications"
+    ]
+  },
+  {
+    "package": "sniffio",
+    "retrieved_at": "2026-12-09T11:05:25.354202+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "python-trio/sniffio"
+    ]
+  },
+  {
+    "package": "werkzeug",
+    "retrieved_at": "2026-12-09T11:05:25.521147+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/pallets/werkzeug/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Pallets"
+        ],
+        "source_sha256": "034eea464e7de4832889cd6268030f576097ad969387b988a40fe9a0be17c56d",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets/werkzeug"
+    ]
+  },
+  {
+    "package": "opentelemetry-exporter-otlp-proto-common",
+    "retrieved_at": "2026-12-09T11:05:25.718415+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/open-telemetry/oteps/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "open-telemetry/opentelemetry-python",
+      "open-telemetry/oteps"
+    ]
+  },
+  {
+    "package": "exceptiongroup",
+    "retrieved_at": "2026-12-09T11:05:25.727512+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "agronholm/exceptiongroup"
+    ]
+  },
+  {
+    "package": "itsdangerous",
+    "retrieved_at": "2026-12-09T11:05:25.874713+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/pallets/itsdangerous/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Pallets"
+        ],
+        "source_sha256": "201c20759a79bd30b8fcb38ce5539ed1dc28ff2b39d4f9742a6a54d696033a79",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets/itsdangerous"
+    ]
+  },
+  {
+    "package": "flask",
+    "retrieved_at": "2026-12-09T11:05:25.888585+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/pallets/flask/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Pallets"
+        ],
+        "source_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets/flask"
+    ]
+  },
+  {
+    "package": "python-discovery",
+    "retrieved_at": "2026-12-09T11:05:26.071142+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Bern\u00e1t G\u00e1bor"
+        ],
+        "source_sha256": "e82c2be5ee8ccf3f78e1bc834c975af1d4dc94e49f41809c20cf3fa3ff394745",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/pyenv/pyenv/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "tox-dev/python-discovery",
+      "pyenv/pyenv"
+    ]
+  },
+  {
+    "package": "blinker",
+    "retrieved_at": "2026-12-09T11:05:26.081504+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/pallets-eco/blinker/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 1,
+        "distinct_named_entries": 1,
+        "names": [
+          "Pallets Ecosystem"
+        ],
+        "source_sha256": "15282c47ae7a34e94d54691d8146dbbb708e6f9c270298fa68edae446a73fefc",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets-eco/blinker"
+    ]
+  },
+  {
+    "package": "pymupdf",
+    "retrieved_at": "2026-12-09T11:05:26.171669+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pymupdf/pymupdf",
+      "pymupdf/PyMuPDF"
+    ]
+  },
+  {
+    "package": "litellm",
+    "retrieved_at": "2026-12-09T11:05:26.243380+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/user-attachments/assets/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "BerriAI/litellm",
+      "user-attachments/assets",
+      "BerriAI/terraform-google-litellm"
+    ]
+  },
+  {
+    "package": "cachecontrol",
+    "retrieved_at": "2026-12-09T11:05:26.440115+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "psf/cachecontrol",
+      "httplib2/httplib2"
+    ]
+  },
+  {
+    "package": "croniter",
+    "retrieved_at": "2026-12-09T11:05:26.522606+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pallets-eco/croniter",
+      "astral-sh/uv"
+    ]
+  },
+  {
+    "package": "poetry-core",
+    "retrieved_at": "2026-12-09T11:05:26.859098+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 7,
+        "distinct_named_entries": 7,
+        "names": [
+          "Arun Babu Neelicattu",
+          "Bjorn Neergaard",
+          "Branch Vincent",
+          "Randy D\u00f6ring",
+          "Steph Samson",
+          "finswimmer",
+          "Bartosz Sokorski"
+        ],
+        "source_sha256": "452473f14885c8871ffec8b5e82833d4769da96b1dd2c313ea46f2518dcebf0a",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      },
+      {
+        "source_url": "https://raw.githubusercontent.com/python-poetry/poetry-core/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 7,
+        "distinct_named_entries": 7,
+        "names": [
+          "Arun Babu Neelicattu",
+          "Bjorn Neergaard",
+          "Branch Vincent",
+          "Randy D\u00f6ring",
+          "Steph Samson",
+          "finswimmer",
+          "Bartosz Sokorski"
+        ],
+        "source_sha256": "fa4d52e469b2699afd7be7a8018a304c807fb59ce8c230b01ebf3f5bc732ba3d",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "python-poetry/poetry",
+      "python-poetry/poetry-core"
+    ]
+  },
+  {
+    "package": "jupyterlab-pygments",
+    "retrieved_at": "2026-12-09T11:05:26.899786+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "jupyterlab/jupyterlab_pygments"
+    ]
+  },
+  {
+    "package": "django",
+    "retrieved_at": "2026-12-09T11:05:26.996140+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "django/django"
+    ]
+  },
+  {
+    "package": "posthog",
+    "retrieved_at": "2026-12-09T11:05:27.034946+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 2,
+        "distinct_named_entries": 1,
+        "names": [
+          "PostHog"
+        ],
+        "source_sha256": "a2a7302813c3675ab0e898b0af194c792c9ff1f0e11788d2534726188410c85b",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "posthog/posthog-python"
+    ]
+  },
+  {
+    "package": "poetry",
+    "retrieved_at": "2026-12-09T11:05:27.253704+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/python-poetry/poetry/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 7,
+        "distinct_named_entries": 7,
+        "names": [
+          "Arun Babu Neelicattu",
+          "Bjorn Neergaard",
+          "Branch Vincent",
+          "Randy D\u00f6ring",
+          "Steph Samson",
+          "finswimmer",
+          "Bartosz Sokorski"
+        ],
+        "source_sha256": "452473f14885c8871ffec8b5e82833d4769da96b1dd2c313ea46f2518dcebf0a",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      },
+      {
+        "source_url": "https://raw.githubusercontent.com/python-poetry/cleo/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 2,
+        "distinct_named_entries": 2,
+        "names": [
+          "Bartosz Sokorski",
+          "Branch Vincent"
+        ],
+        "source_sha256": "5de4120d658b3fcbd9ac111095fab5fa8326d2b94e8f03d605e14ad048a65456",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "python-poetry/poetry",
+      "python-poetry/cleo",
+      "python-poetry/poetry-core"
+    ]
+  },
+  {
+    "package": "crashtest",
+    "retrieved_at": "2026-12-09T11:05:27.312574+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "sdispater/crashtest"
+    ]
+  },
+  {
+    "package": "opentelemetry-instrumentation-threading",
+    "retrieved_at": "2026-12-09T11:05:27.404901+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "open-telemetry/opentelemetry-python-contrib"
+    ]
+  },
+  {
+    "package": "trio",
+    "retrieved_at": "2026-12-09T11:05:27.464704+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "python-trio/trio"
+    ]
+  },
+  {
+    "package": "msgspec",
+    "retrieved_at": "2026-12-09T11:05:27.582162+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/msgspec/msgspec/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 5,
+        "distinct_named_entries": 5,
+        "names": [
+          "The msgspec community",
+          "Ofek Lev",
+          "Nikita Sobolev",
+          "Janek Nouvertn\u00e9",
+          "Tseluiko Aleksandr"
+        ],
+        "source_sha256": "e506a37d9cbc7783566a4ebf6450b29738955c4dac45e5ab68319c0af6034779",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "msgspec/msgspec",
+      "ijl/orjson"
+    ]
+  },
+  {
+    "package": "jupyterlab",
+    "retrieved_at": "2026-12-09T11:05:27.631001+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/topics/jupyterlab-extension/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "jupyterlab/jupyterlab",
+      "topics/jupyterlab-extension",
+      "apps/lock"
+    ]
+  },
+  {
+    "package": "genai-prices",
+    "retrieved_at": "2026-12-09T11:05:27.709843+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pydantic/genai-prices"
+    ]
+  },
+  {
+    "package": "jupyterlab-server",
+    "retrieved_at": "2026-12-09T11:05:27.915267+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "jupyterlab/jupyterlab_server"
+    ]
+  },
+  {
+    "package": "logfire-api",
+    "retrieved_at": "2026-12-09T11:05:28.081072+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pydantic/logfire"
+    ]
+  },
+  {
+    "package": "pymupdf-layout",
+    "retrieved_at": "2026-12-09T11:05:28.107012+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": []
+  },
+  {
+    "package": "maxminddb",
+    "retrieved_at": "2026-12-09T11:05:28.129003+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "maxmind/MaxMind-DB-Reader-python"
+    ]
+  },
+  {
+    "package": "tox",
+    "retrieved_at": "2026-12-09T11:05:28.132849+00:00",
+    "declared_rosters": [
+      {
+        "source_url": "https://raw.githubusercontent.com/tox-dev/tox/HEAD/pyproject.toml",
+        "field": "project.maintainers",
+        "declared_entries": 3,
+        "distinct_named_entries": 3,
+        "names": [
+          "Bern\u00e1t G\u00e1bor",
+          "J\u00fcrgen Gmach",
+          "Rahul Devikar"
+        ],
+        "source_sha256": "89f642a20e1c4a4c088070264d8eb8fecfaa44f7a9893e6a5359776633e8e700",
+        "limitation": "Declarative roster may be incomplete; a named organisation is not necessarily one human."
+      }
+    ],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "tox-dev/tox"
+    ]
+  },
+  {
+    "package": "twisted",
+    "retrieved_at": "2026-12-09T11:05:28.192467+00:00",
+    "declared_rosters": [],
+    "errors": [
+      {
+        "url": "https://raw.githubusercontent.com/sponsors/twisted/HEAD/pyproject.toml",
+        "type": "HTTPError",
+        "message": "HTTP Error 404: Not Found"
+      }
+    ],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "twisted/twisted",
+      "sponsors/twisted",
+      "user-attachments/assets"
+    ]
+  },
+  {
+    "package": "logfire-sdk",
+    "retrieved_at": "2026-12-09T11:05:28.287974+00:00",
+    "declared_rosters": [],
+    "errors": [],
+    "scope": "current repository declarations, not registry permissions or historical snapshot",
+    "repository_candidates": [
+      "pydantic/logfire"
+    ]
+  }
+]

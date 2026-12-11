@@ -1,0 +1,30 @@
+{
+  "name": "nvidia-cusparselt-cu13",
+  "version": "0.10.0",
+  "summary": "NVIDIA cuSPARSELt",
+  "project_urls": {
+    "Homepage": "https://developer.nvidia.com/cusparselt"
+  },
+  "home_page": "https://developer.nvidia.com/cusparselt",
+  "description_snippets": [
+    "**NVIDIA cuSPARSELt** is a high-performance CUDA library dedicated to general matrix-matrix operations in which at least one operand is a structured sparse matrix with 50\\% sparsity ratio:",
+    "**Download:** `developer.nvidia.com/cusparselt/downloads <https://developer.nvidia.com/cusparselt/downloads>`_",
+    "`cuSPARSELt Example 1 <https://github.com/NVIDIA/CUDALibrarySamples/tree/main/cuSPARSELt/matmul>`_,",
+    "`cuSPARSELt Example 2 <https://github.com/NVIDIA/CUDALibrarySamples/tree/main/cuSPARSELt/matmul_advanced>`_",
+    "- `Exploiting NVIDIA Ampere Structured Sparsity with cuSPARSELt <https://developer.nvidia.com/blog/exploiting-ampere-structured-sparsity-with-cusparselt/>`_",
+    "- `Structured Sparsity in the NVIDIA Ampere Architecture and Applications in Search Engines <https://developer.nvidia.com/blog/structured-sparsity-in-the-nvidia-ampere-architecture-and-applications-in-search-engines/>`__",
+    "- `Making the Most of Structured Sparsity in the NVIDIA Ampere Architecture <https://www.nvidia.com/en-us/on-demand/session/gtcspring21-s31552/>`__",
+    "* *NVIDIA Sparse MMA tensor core* support"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cusparselt-cu13/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.938107+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparselt-cu13/json",
+    "raw_sha256": "62f889113b05e4fb3214b6109861230e4e3e9263965bf338dfb768128837a49f",
+    "raw_bytes": 33466
+  },
+  "declared_author_name": "NVIDIA Corporation",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

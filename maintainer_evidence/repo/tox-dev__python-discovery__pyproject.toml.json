@@ -1,0 +1,18 @@
+{
+  "repository": "tox-dev/python-discovery",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:44.361389+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/tox-dev/python-discovery/HEAD/pyproject.toml",
+    "raw_sha256": "e82c2be5ee8ccf3f78e1bc834c975af1d4dc94e49f41809c20cf3fa3ff394745",
+    "raw_bytes": 10641
+  },
+  "explicit_project_maintainers": [
+    "Bernát Gábor"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Bern\\u00e1t G\\u00e1bor\"]"
+  ]
+}

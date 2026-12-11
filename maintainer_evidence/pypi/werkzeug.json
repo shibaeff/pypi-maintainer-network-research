@@ -1,0 +1,26 @@
+{
+  "name": "Werkzeug",
+  "version": "3.1.9",
+  "summary": "The comprehensive WSGI web application library.",
+  "project_urls": {
+    "Changes": "https://werkzeug.palletsprojects.com/page/changes/",
+    "Chat": "https://discord.gg/pallets",
+    "Documentation": "https://werkzeug.palletsprojects.com/",
+    "Donate": "https://palletsprojects.com/donate",
+    "Source": "https://github.com/pallets/werkzeug/"
+  },
+  "home_page": "",
+  "description_snippets": [
+    "The Pallets organization develops and supports Werkzeug and other",
+    "users, and allow the maintainers to devote more time to the projects,"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/werkzeug/json",
+    "retrieval_timestamp": "2026-12-09T11:04:26.320319+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/werkzeug/json",
+    "raw_sha256": "c8eef9776f47f1ccebe773eed4985be3580ceeacd6c4d3393cc59cc0b2383af2",
+    "raw_bytes": 155517
+  }
+}

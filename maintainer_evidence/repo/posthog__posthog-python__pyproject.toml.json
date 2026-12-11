@@ -1,0 +1,19 @@
+{
+  "repository": "posthog/posthog-python",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:39.210490+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/posthog/posthog-python/HEAD/pyproject.toml",
+    "raw_sha256": "a2a7302813c3675ab0e898b0af194c792c9ff1f0e11788d2534726188410c85b",
+    "raw_bytes": 5666
+  },
+  "explicit_project_maintainers": [
+    "PostHog",
+    "PostHog"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"PostHog\", \"PostHog\"]"
+  ]
+}

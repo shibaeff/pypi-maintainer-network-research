@@ -1,0 +1,14 @@
+{
+  "repository": "pydantic/genai-prices",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pydantic/genai-prices/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:40.203036+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pydantic/genai-prices/HEAD/pyproject.toml",
+    "raw_sha256": "8843d28546cf4cb33ab581053db4612ba8c07360b5b54ec64f5e53e72eeb18ac",
+    "raw_bytes": 3864
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

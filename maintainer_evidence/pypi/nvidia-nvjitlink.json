@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-nvjitlink",
+  "version": "13.5.79",
+  "summary": "Nvidia JIT LTO Library",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-nvjitlink/json",
+    "retrieval_timestamp": "2026-12-09T11:04:29.421349+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-nvjitlink/json",
+    "raw_sha256": "96482ae418b6dfbddab2ddb6414c0663319ad63e5599a504a720cceeafb51057",
+    "raw_bytes": 45769
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

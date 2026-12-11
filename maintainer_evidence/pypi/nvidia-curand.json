@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-curand",
+  "version": "10.4.5.76",
+  "summary": "NVIDIA cuRAND library",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-curand/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.697607+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-curand/json",
+    "raw_sha256": "6b2eadfd59f58df62d8b50958a79b760b645f8020c2cdc6d64fbab36cf280d22",
+    "raw_bytes": 43044
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

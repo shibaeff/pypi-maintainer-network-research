@@ -1,0 +1,14 @@
+{
+  "repository": "jupyterlab/jupyterlab",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:33.655006+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/pyproject.toml",
+    "raw_sha256": "a99a9f98277543b711949792ca1c7219fdfbdfea92652d8b92b6854aa65016f9",
+    "raw_bytes": 10895
+  },
+  "explicit_project_maintainers": null,
+  "snippets": []
+}

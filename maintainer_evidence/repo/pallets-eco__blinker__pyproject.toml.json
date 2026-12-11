@@ -1,0 +1,18 @@
+{
+  "repository": "pallets-eco/blinker",
+  "path": "pyproject.toml",
+  "source": {
+    "url": "https://raw.githubusercontent.com/pallets-eco/blinker/HEAD/pyproject.toml",
+    "retrieval_timestamp": "2026-12-09T11:04:36.188612+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/pallets-eco/blinker/HEAD/pyproject.toml",
+    "raw_sha256": "15282c47ae7a34e94d54691d8146dbbb708e6f9c270298fa68edae446a73fefc",
+    "raw_bytes": 4336
+  },
+  "explicit_project_maintainers": [
+    "Pallets Ecosystem"
+  ],
+  "snippets": [
+    "[project].maintainers = [\"Pallets Ecosystem\"]"
+  ]
+}

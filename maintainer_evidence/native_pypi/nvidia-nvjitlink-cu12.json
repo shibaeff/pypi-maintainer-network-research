@@ -1,0 +1,16 @@
+{
+  "package": "nvidia-nvjitlink-cu12",
+  "status": 200,
+  "title": "nvidia-nvjitlink-cu12 \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/nvidia-nvjitlink-cu12/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/nvidia/",
+      "label": "NVIDIA"
+    }
+  ],
+  "source_sha256": "78c3815aa6466a9e91fdf8245ebcbb0d232e169f0280500588df998f85a96246",
+  "retrieved_at": "2026-12-09T11:06:54.168Z"
+}

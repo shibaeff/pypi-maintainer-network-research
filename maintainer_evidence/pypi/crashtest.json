@@ -1,0 +1,23 @@
+{
+  "name": "crashtest",
+  "version": "0.4.1",
+  "summary": "Manage Python errors with ease",
+  "project_urls": {
+    "Homepage": "https://github.com/sdispater/crashtest",
+    "Repository": "https://github.com/sdispater/crashtest"
+  },
+  "home_page": "https://github.com/sdispater/crashtest",
+  "description_snippets": [
+    "# Crashtest",
+    "[![Tests](https://github.com/sdispater/crashtest/actions/workflows/main.yml/badge.svg)](https://github.com/sdispater/crashtest/actions/workflows/main.yml)"
+  ],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/crashtest/json",
+    "retrieval_timestamp": "2026-12-09T11:04:27.874654+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/crashtest/json",
+    "raw_sha256": "dc54cadc515e84e04556d5f91481ed2ee6522e2dff85d8262920110d5f4229e2",
+    "raw_bytes": 9418
+  }
+}

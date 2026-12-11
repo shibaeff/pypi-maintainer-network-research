@@ -1,0 +1,19 @@
+{
+  "name": "nvidia-cusparse",
+  "version": "12.9.8.2",
+  "summary": "CUSPARSE native runtime libraries",
+  "project_urls": {},
+  "home_page": "",
+  "description_snippets": [],
+  "declared_maintainer_name": "",
+  "source": {
+    "url": "https://pypi.org/pypi/nvidia-cusparse/json",
+    "retrieval_timestamp": "2026-12-09T11:04:30.259334+00:00",
+    "http_status": 200,
+    "final_url": "https://pypi.org/pypi/nvidia-cusparse/json",
+    "raw_sha256": "5d5411404c6cbc35c3d33017783b15496e24c8fce9b1df8465b097889610fe1d",
+    "raw_bytes": 49681
+  },
+  "declared_author_name": "",
+  "publisher_metadata_note": "Self-declared author name, not verified registry owner or maintainer roster."
+}

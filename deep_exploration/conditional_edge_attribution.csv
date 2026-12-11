@@ -1,0 +1,107 @@
+source,target,affected_package,lost_core_exposure,specifier,marker_available
+cryptography,cffi,pycparser,64,>=2.0.0,False
+cryptography,cffi,cffi,64,>=2.0.0,False
+cryptography,typing-extensions,typing-extensions,25,>=4.13.2,False
+cffi,pycparser,pycparser,96,,False
+anyio,exceptiongroup,exceptiongroup,70,>=1.0.2,False
+pytest,colorama,colorama,14,>=0.4,False
+pytest,exceptiongroup,typing-extensions,12,>=1,False
+pytest,exceptiongroup,exceptiongroup,13,>=1,False
+pytest,tomli,tomli,14,>=2,False
+pyjwt,typing-extensions,typing-extensions,2,>=4.0,False
+uvicorn,typing-extensions,typing-extensions,1,>=4.0,False
+referencing,typing-extensions,typing-extensions,8,>=4.4.0,False
+tqdm,colorama,colorama,11,,False
+aiosignal,typing-extensions,typing-extensions,1,>=4.2,False
+google-auth,cryptography,typing-extensions,7,>=38.0.3 | >=41.0.5,False
+google-auth,cryptography,pycparser,31,>=38.0.3 | >=41.0.5,False
+google-auth,cryptography,cffi,31,>=38.0.3 | >=41.0.5,False
+google-auth,cryptography,cryptography,31,>=38.0.3 | >=41.0.5,False
+hatchling,tomli,tomli,1,>=1.2.2,False
+httpx2,anyio,exceptiongroup,10,>=4.10,False
+httpx2,httpcore2,httpcore2,37,==2.16.2,False
+httpx2,httpx2-jsfetch,httpx2-jsfetch,37,,False
+typer,colorama,colorama,4,,False
+huggingface-hub,tomli,tomli,9,>=1.1.0,False
+virtualenv,typing-extensions,typing-extensions,2,>=4.16,False
+exceptiongroup,typing-extensions,typing-extensions,15,>=4.6.0,False
+alembic,tomli,tomli,3,,False
+mypy,tomli,tomli,1,>=1.1.0,False
+mypy,typing-extensions,typing-extensions,1,>=4.6.0 | >=4.14.0,False
+psycopg,typing-extensions,typing-extensions,1,>=4.6,False
+pynacl,cffi,pycparser,2,>=1.4.1 | >=2.0.0,False
+pynacl,cffi,cffi,2,>=1.4.1 | >=2.0.0,False
+pypdf,typing-extensions,typing-extensions,1,>=4.0,False
+keyring,secretstorage,typing-extensions,2,>=3.2,False
+keyring,secretstorage,pycparser,2,>=3.2,False
+keyring,secretstorage,cffi,2,>=3.2,False
+keyring,secretstorage,cryptography,3,>=3.2,False
+gitpython,typing-extensions,typing-extensions,1,>=3.10.0.2,False
+black,tomli,tomli,2,>=1.1.0,False
+black,typing-extensions,typing-extensions,1,>=4.0.1,False
+structlog,typing-extensions,typing-extensions,1,,False
+ipython,colorama,colorama,5,>=0.4.4,False
+ipython,typing-extensions,typing-extensions,2,>=4.6,False
+pyzmq,cffi,pycparser,6,,False
+pyzmq,cffi,cffi,6,,False
+build,colorama,colorama,2,,False
+build,tomli,tomli,1,>=1.1.0,False
+aioitertools,typing-extensions,typing-extensions,1,>=4.0,False
+google-cloud-aiplatform,google-genai,exceptiongroup,1,"<3.0.0,>=1.37.0 | <3.0.0,>=1.66.0",False
+google-cloud-aiplatform,google-genai,httpcore2,1,"<3.0.0,>=1.37.0 | <3.0.0,>=1.66.0",False
+google-cloud-aiplatform,google-genai,httpx2-jsfetch,1,"<3.0.0,>=1.37.0 | <3.0.0,>=1.66.0",False
+google-cloud-aiplatform,google-genai,truststore,1,"<3.0.0,>=1.37.0 | <3.0.0,>=1.66.0",False
+loguru,colorama,colorama,1,>=0.3.4,False
+argon2-cffi-bindings,cffi,pycparser,2,>=1.0.1 | >=2 | >=2.1.1,False
+argon2-cffi-bindings,cffi,cffi,2,>=1.0.1 | >=2 | >=2.1.1,False
+vcs-versioning,tomli,tomli,1,>=1,False
+vcs-versioning,typing-extensions,typing-extensions,1,>=4.1,False
+mistune,typing-extensions,typing-extensions,1,,False
+dulwich,typing-extensions,typing-extensions,1,>=4.6.0,False
+celery,exceptiongroup,exceptiongroup,1,>=1.3.1,False
+colorlog,colorama,colorama,1,,False
+flask-cors,typing-extensions,typing-extensions,1,>=4.6.0,False
+confluent-kafka,typing-extensions,typing-extensions,1,,False
+boto3-stubs,typing-extensions,typing-extensions,1,>=4.1.0,False
+bytecode,typing-extensions,typing-extensions,1,,False
+cyclonedx-python-lib,typing-extensions,typing-extensions,2,"<5.0,>=4.6",False
+astroid,typing-extensions,typing-extensions,1,>=4,False
+fakeredis,typing-extensions,typing-extensions,1,>=4.7,False
+async-lru,typing-extensions,typing-extensions,1,>=4.0.0,False
+trio,cffi,pycparser,3,>=1.14,False
+trio,cffi,cffi,3,>=1.14,False
+trio,exceptiongroup,typing-extensions,1,,False
+trio,exceptiongroup,exceptiongroup,1,,False
+pylint,colorama,colorama,1,>=0.4.5,False
+pylint,tomli,tomli,1,>=1.1,False
+mypy-boto3-s3,typing-extensions,typing-extensions,1,,False
+libcst,typing-extensions,typing-extensions,1,,False
+cattrs,exceptiongroup,exceptiongroup,1,>=1.1.1,False
+qrcode,colorama,colorama,1,,False
+graphql-relay,typing-extensions,typing-extensions,1,"<5,>=4.1",False
+bandit,colorama,colorama,1,>=0.3.9,False
+bidict,typing-extensions,typing-extensions,2,>=4.0,False
+gevent,cffi,pycparser,1,>=2.1.1,False
+gevent,cffi,cffi,1,>=2.1.1,False
+cloudpathlib,typing-extensions,typing-extensions,1,>4,False
+catalogue,typing-extensions,typing-extensions,1,>=3.6.4,False
+wasabi,colorama,colorama,2,>=0.4.6,False
+wasabi,typing-extensions,typing-extensions,1,"<5.0.0,>=3.7.4.1",False
+jupyter-builder,tomli,tomli,1,,False
+ghapi,tomli,tomli,1,,False
+confection,typing-extensions,typing-extensions,1,"<5.0,>=4.0",False
+nodejs-wheel-binaries,typing-extensions,typing-extensions,2,,False
+sphinx,colorama,colorama,1,>=0.4.6,False
+blake3,typing-extensions,typing-extensions,1,>=4.6.0,False
+pycares,cffi,pycparser,2,>=1.5.0 | >=2.0.0b1,False
+pycares,cffi,cffi,2,>=1.5.0 | >=2.0.0b1,False
+mkdocs,colorama,colorama,1,>=0.4,False
+maturin,tomli,tomli,1,>=1.1.0,False
+twine,keyring,typing-extensions,1,>=21.2.0,False
+twine,keyring,pycparser,1,>=21.2.0,False
+twine,keyring,cffi,1,>=21.2.0,False
+twine,keyring,cryptography,1,>=21.2.0,False
+vulture,tomli,tomli,1,>=1.1.0,False
+datamodel-code-generator,black,tomli,1,>=19.10b0 | >=26.5,False
+incremental,tomli,tomli,2,,False
+logfire-sdk,tomli,tomli,1,>=2.0.1,False

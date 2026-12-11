@@ -1,0 +1,16 @@
+{
+  "package": "litellm",
+  "status": 200,
+  "title": "litellm \u00b7 PyPI",
+  "source_url": "https://pypi.org/project/litellm/",
+  "ownership_sections_present": true,
+  "registry_links": [
+    {
+      "heading": "Owner",
+      "href": "/org/LiteLLM/",
+      "label": "LiteLLM"
+    }
+  ],
+  "source_sha256": "74aa928c1aff386a38270a74c6202166b479a26538edc788837d1e4ec7bdc95c",
+  "retrieved_at": "2026-12-09T11:06:49.114Z"
+}

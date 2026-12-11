@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "interpreter": "/usr/local/bin/python3",
+  "hash_seed": "0",
+  "json_files_compared": [
+    "results.json",
+    "schema_audit.json",
+    "deep_exploration/results.json",
+    "deep_exploration/mixing_null.json",
+    "deep_exploration/mixing_sensitivity.json",
+    "deep_exploration/provenance.json"
+  ],
+  "csv_files_compared": 12,
+  "comparison_counts": {
+    "numeric_values": 58703,
+    "targeted_values": 64,
+    "p_values": 32,
+    "exact_other_values": 7695
+  },
+  "maximum_absolute_numeric_difference": 0.0,
+  "relative_tolerance": 1e-12,
+  "absolute_tolerance": 1e-14,
+  "excluded_json_subtrees": [
+    "execution (workers checked separately)"
+  ],
+  "input_hash_compared": true,
+  "unit_tests_passed": 17,
+  "full_pipeline": "study, exploration, sensitivity, tests, report figures executed successfully",
+  "identity_audits": "Historical only; not independently reproducible from public pseudonyms."
+}

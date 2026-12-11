@@ -1,0 +1,35 @@
+{
+  "public_snapshot": true,
+  "role_values": [
+    "Maintainer",
+    "Owner"
+  ],
+  "identity_audit": "Not available from pseudonymous snapshot",
+  "nodes": 1059,
+  "edges": 2371,
+  "core": 1000,
+  "closure": 59,
+  "conditional_edges": 225,
+  "owner_types": {
+    "unknown_org": 567,
+    "community": 49,
+    "unknown_domain": 163,
+    "foundation": 3,
+    "individual": 181,
+    "company": 96
+  },
+  "mapped": 148,
+  "account_coverage": 991,
+  "ownerkey_coverage": 878,
+  "missing_deps": 5,
+  "snapshot_dates": [
+    "2026-11-19"
+  ],
+  "seed_rank_minmax": [
+    1.0,
+    1000.0
+  ],
+  "downloads_nonincreasing_by_seed_rank": true,
+  "self_loops": 0,
+  "scc_max": 3
+}
